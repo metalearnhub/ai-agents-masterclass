@@ -1,0 +1,257 @@
+<div class="dd-article dd-b">
+<!--COVER-->
+<div class="dd-brief">
+<p class="dd-brief-title">The 60-second brief</p>
+<ol>
+<li>Schema markup for AI search is useful, but it is not a citation lever. A May 2026 Ahrefs study of 1,885 pages that added schema found no major lift in AI citations on Google AI Overviews, AI Mode or ChatGPT.</li>
+<li>Google says there is no special schema.org markup needed to appear in AI Overviews or AI Mode. Microsoft says schema helps its search and AI systems understand content.</li>
+<li>Schema still earns its place: it states your business facts in one clean format, it is required for some Google results such as product snippets, and it keeps your name, address, prices and dates consistent everywhere a machine reads them.</li>
+</ol>
+<p class="dd-decision">Decision: add LocalBusiness, Product and Article schema where they match visible content, keep FAQ markup only if it already exists, and spend the rest of your time on the content itself.</p>
+</div>
+<div class="dd-tiles">
+<div class="dd-tile"><b>1,885</b><span>pages that added JSON-LD, tracked against 4,000 control pages (Ahrefs, May 2026)</span></div>
+<div class="dd-tile"><b>0</b><span>special schema types Google says you need for AI Overviews or AI Mode (Google Search Central, updated Dec 10, 2025)</span></div>
+<div class="dd-tile"><b>May 7, 2026</b><span>the date FAQ rich results stopped showing in Google Search</span></div>
+</div>
+<p>This brief is for business owners and marketers who keep hearing that structured data is the secret to getting into ChatGPT and Google's AI answers. It covers what the evidence says, the four schema types the title promises, copy-ready JSON-LD for each, and a checklist to keep it accurate.</p>
+<nav class="dd-toc" aria-label="Table of contents">
+<p class="dd-toc-title">In this brief</p>
+<ol>
+<li><a href="#evidence">Move 01: Know what schema does in AI search</a></li>
+<li><a href="#local">Move 02: Mark up your business with LocalBusiness</a></li>
+<li><a href="#product">Move 03: Give products and services Product schema</a></li>
+<li><a href="#article">Move 04: Label posts with Article schema</a></li>
+<li><a href="#faq-schema">Move 05: Decide what to do with FAQ schema</a></li>
+<li><a href="#validate">Move 06: Validate it and keep it true</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<p class="dd-kicker">Move 01 · Understand</p>
+<h2 id="evidence">Know what schema markup does in AI search</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Schema markup is a block of JSON-LD code that labels the facts on a page: this is a business, this is its address, this is a price.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Machines read labels faster and more reliably than they read layout.</p></div>
+<div><span class="dd-lab">Do this</span><p>Treat schema as accuracy infrastructure, not a ranking trick.</p></div>
+</div>
+<p>Start with the platform owners. Google's guidance on AI features says "There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary," and that there is "no special schema.org structured data that you need to add." The same page asks you to make sure your structured data matches the visible text. For reference, check the documentation <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">here</a>.</p>
+<p>Microsoft is more direct about using it. In an October 8, 2025 post, Krishna Madhavan of Microsoft Bing wrote that "Schema is a type of code that helps search engines and AI systems understand your content," and listed "Use schema, clear headings, and modular layouts" among the core practices. Earlier, at SMX Munich in March 2025, Microsoft's Fabrice Canel was reported to confirm that schema helps Microsoft's language models, including Copilot, understand content. OpenAI has not published whether ChatGPT search reads structured data.</p>
+<p>Then the evidence. Ahrefs tracked 1,885 pages that added JSON-LD between August 2025 and March 2026 and compared them with 4,000 similar pages that never did. In the 30 days after adding schema, citations changed by -4.6% in AI Overviews, +2.4% in AI Mode and +2.2% in ChatGPT. Only the AI Overviews change was statistically significant, and both groups were already declining before the change. The authors' conclusion: adding schema "produced no major uplift in citations on any platform."</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 300" role="img" aria-labelledby="sm1t sm1d" xmlns="http://www.w3.org/2000/svg">
+<title id="sm1t">Change in AI citations 30 days after pages added schema, versus matched pages that did not</title>
+<desc id="sm1d">Bar chart on a scale from minus 6 to plus 6 percent. Google AI Overviews: minus 4.6 percent, statistically significant but small. Google AI Mode: plus 2.4 percent, not significant. ChatGPT: plus 2.2 percent, not significant. Source: Ahrefs, May 2026, 1,885 pages.</desc>
+<defs><linearGradient id="sm1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="300" rx="14" fill="url(#sm1g)"/>
+<text x="24" y="32" class="svg-ax">EXHIBIT · CHANGE IN AI CITATIONS AFTER ADDING SCHEMA</text>
+<g stroke="#2e3a42" stroke-width="1">
+<line x1="200" y1="56" x2="200" y2="236"/><line x1="266.7" y1="56" x2="266.7" y2="236"/><line x1="333.3" y1="56" x2="333.3" y2="236"/><line x1="466.7" y1="56" x2="466.7" y2="236"/><line x1="533.3" y1="56" x2="533.3" y2="236"/><line x1="600" y1="56" x2="600" y2="236"/>
+</g>
+<line x1="400" y1="50" x2="400" y2="240" stroke="#8b98a3" stroke-width="2"/>
+<text x="24" y="92" class="svg-num">AI Overviews</text>
+<rect x="246.7" y="76" width="153.3" height="24" fill="#3fbfa6"/>
+<text x="240" y="93" class="svg-num" text-anchor="end">-4.6%</text>
+<text x="24" y="152" class="svg-num">AI Mode</text>
+<rect x="400" y="136" width="80" height="24" fill="#5f666b"/>
+<text x="488" y="153" class="svg-num">+2.4%</text>
+<text x="24" y="212" class="svg-num">ChatGPT</text>
+<rect x="400" y="196" width="73.3" height="24" fill="#5f666b"/>
+<text x="481" y="213" class="svg-num">+2.2%</text>
+<text x="200" y="258" class="svg-ax" text-anchor="middle">-6%</text><text x="266.7" y="258" class="svg-ax" text-anchor="middle">-4%</text><text x="333.3" y="258" class="svg-ax" text-anchor="middle">-2%</text><text x="400" y="258" class="svg-ax" text-anchor="middle">0</text><text x="466.7" y="258" class="svg-ax" text-anchor="middle">+2%</text><text x="533.3" y="258" class="svg-ax" text-anchor="middle">+4%</text><text x="600" y="258" class="svg-ax" text-anchor="middle">+6%</text>
+<text x="24" y="284" class="svg-s">Green: statistically significant. Grey: not different from zero. Source: Ahrefs, 1,885 pages, May 2026.</text>
+</svg>
+<figcaption><b>Exhibit 1.</b> Adding schema did not move AI citations in a meaningful way on any platform Ahrefs measured.</figcaption>
+</figure>
+<p>So why bother? Because schema does three jobs that still matter. It states your core facts (name, address, hours, prices, author, dates) in one format that Google, Bing and other systems can read without guessing. It is required for some Google results, such as product snippets and merchant listings. And it forces you to decide which facts are true, which is where most businesses quietly fail: the hours on the website, the Google Business Profile and the Facebook Page disagree, and every machine that reads them inherits the confusion.</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 260" role="img" aria-labelledby="sm2t sm2d" xmlns="http://www.w3.org/2000/svg">
+<title id="sm2t">Timeline of what platforms said and measured about schema and AI search</title>
+<desc id="sm2d">Timeline from March 2025 to May 2026. March 2025: Microsoft's Fabrice Canel reported to confirm schema helps Copilot understand content. October 2025: Microsoft Bing post lists schema as a core practice. December 2025: Google's AI features page says no special schema is needed. May 7, 2026: FAQ rich results stop showing in Google Search. May 11, 2026: Ahrefs study finds no major citation uplift from adding schema.</desc>
+<defs><linearGradient id="sm2g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="260" rx="14" fill="url(#sm2g)"/>
+<text x="24" y="32" class="svg-ax">EXHIBIT · WHAT PLATFORMS SAID AND MEASURED, 2025-2026</text>
+<line x1="48" y1="120" x2="600" y2="120" stroke="#8b98a3" stroke-width="2"/>
+<circle cx="48" cy="120" r="7" fill="#5f666b"/><circle cx="244" cy="120" r="7" fill="#5f666b"/><circle cx="342" cy="120" r="7" fill="#5f666b"/><circle cx="500" cy="120" r="7" fill="#5f666b"/><circle cx="600" cy="120" r="9" fill="#3fbfa6"/>
+<text x="48" y="92" class="svg-k" text-anchor="start">MAR 2025</text>
+<text x="48" y="150" class="svg-s" text-anchor="start">Microsoft: schema</text><text x="48" y="166" class="svg-s" text-anchor="start">helps Copilot</text>
+<text x="244" y="92" class="svg-k" text-anchor="middle">OCT 2025</text>
+<text x="244" y="150" class="svg-s" text-anchor="middle">Bing: use schema</text><text x="244" y="166" class="svg-s" text-anchor="middle">as a core practice</text>
+<text x="342" y="72" class="svg-k" text-anchor="middle">DEC 2025</text>
+<text x="342" y="196" class="svg-s" text-anchor="middle">Google: no special</text><text x="342" y="212" class="svg-s" text-anchor="middle">schema needed</text>
+<text x="500" y="92" class="svg-k" text-anchor="middle">MAY 7, 2026</text>
+<text x="500" y="150" class="svg-s" text-anchor="middle">FAQ rich results</text><text x="500" y="166" class="svg-s" text-anchor="middle">end in Google</text>
+<text x="600" y="72" class="svg-k" text-anchor="end">MAY 11, 2026</text>
+<text x="600" y="196" class="svg-t" text-anchor="end">Ahrefs: no major</text><text x="600" y="212" class="svg-t" text-anchor="end">citation uplift</text>
+<text x="24" y="244" class="svg-s">Sources: Search Engine Roundtable, Microsoft Advertising blog, Google Search Central, Ahrefs.</text>
+</svg>
+<figcaption><b>Exhibit 2.</b> The platforms describe schema as a way to understand content; the first large test found it does not, by itself, win citations.</figcaption>
+</figure>
+
+<p class="dd-kicker">Move 02 · Identity</p>
+<h2 id="local">Mark up your business with LocalBusiness schema</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>LocalBusiness schema states who you are, where you are, when you open and how to reach you.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>These are the facts an AI assistant repeats when someone asks for a business like yours.</p></div>
+<div><span class="dd-lab">Do this</span><p>Add it once to your home or contact page, using the most specific type that fits.</p></div>
+</div>
+<p>Google requires only two properties, <code>name</code> and <code>address</code>. It recommends <code>telephone</code> with the country code, <code>url</code>, <code>openingHoursSpecification</code>, <code>geo</code> coordinates, <code>priceRange</code> and, for restaurants, <code>menu</code> and <code>servesCuisine</code>. Use the most specific subtype available, such as Restaurant, DaySpa or HealthClub. For reference, check the documentation <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener">here</a>.</p>
+<p>Illustrative example (a fictional cafe; replace every value with your own):</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Example Bean Cafe",
+  "url": "https://www.example.com/",
+  "telephone": "+63-2-0000-0000",
+  "priceRange": "PHP 100-300",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Example Street",
+    "addressLocality": "Bacoor",
+    "addressRegion": "Cavite",
+    "postalCode": "4102",
+    "addressCountry": "PH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 14.45900, "longitude": 120.95800 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "20:00"
+  }],
+  "sameAs": ["https://www.facebook.com/examplebeancafe"]
+}
+&lt;/script&gt;</code></pre></div>
+<p>Match it word for word with your Google Business Profile and your Facebook Page. If the hours differ in three places, fix the source first, then the schema.</p>
+
+<p class="dd-kicker">Move 03 · Offer</p>
+<h2 id="product">Give products and services Product schema</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Product schema labels the name, price, currency and availability of something you sell.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Price questions are the ones AI assistants are most likely to get wrong.</p></div>
+<div><span class="dd-lab">Do this</span><p>Add it to each product or priced-package page, and only with a price that is on the page.</p></div>
+</div>
+<p>For a product snippet, Google requires <code>name</code> plus one of <code>review</code>, <code>aggregateRating</code> or <code>offers</code>. Pages where shoppers can buy are reported separately as merchant listings, which have their own requirements. Never add ratings you did not collect on the page. For reference, check the documentation <a href="https://developers.google.com/search/docs/appearance/structured-data/product-snippet" target="_blank" rel="noopener">here</a>.</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Example Messenger Setup Guide (PDF)",
+  "description": "A step-by-step guide to set up instant replies on a Facebook Page.",
+  "image": "https://www.example.com/images/guide-cover.jpg",
+  "brand": { "@type": "Brand", "name": "Example Brand" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.example.com/guide",
+    "price": "299",
+    "priceCurrency": "PHP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+&lt;/script&gt;</code></pre></div>
+
+<p class="dd-kicker">Move 04 · Authorship</p>
+<h2 id="article">Label posts with Article schema</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Article (or BlogPosting) schema states the headline, author, image and dates of a post.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Dates and authorship are how a reader, or a machine, judges whether the advice is current and whose it is.</p></div>
+<div><span class="dd-lab">Do this</span><p>Add it to every post, with a real author page and both dates.</p></div>
+</div>
+<p>Google lists no required properties for Article. It recommends <code>headline</code>, <code>image</code> (16x9, 4x3 and 1x1 if you can), <code>datePublished</code>, <code>dateModified</code> and an <code>author</code> with a name and a <code>url</code> or <code>sameAs</code> that identifies the person. Put only the person's name in <code>author.name</code>, with no job title or "posted by". For reference, check the documentation <a href="https://developers.google.com/search/docs/appearance/structured-data/article" target="_blank" rel="noopener">here</a>.</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Reply to Every Facebook Message in Minutes",
+  "image": ["https://www.example.com/images/post-16x9.jpg"],
+  "datePublished": "2026-11-29T08:00:00+08:00",
+  "dateModified": "2026-11-29T08:00:00+08:00",
+  "author": {
+    "@type": "Person",
+    "name": "Your Name",
+    "url": "https://www.example.com/about"
+  }
+}
+&lt;/script&gt;</code></pre></div>
+
+<p class="dd-kicker">Move 05 · Decide</p>
+<h2 id="faq-schema">Decide what to do with FAQ schema after May 2026</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>FAQPage schema marks up question-and-answer pairs that are visible on the page.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Google stopped showing FAQ rich results on May 7, 2026.</p></div>
+<div><span class="dd-lab">Do this</span><p>Keep the visible FAQ section. Keep existing markup if you like; don't build new markup for Google.</p></div>
+</div>
+<p>As reported by Search Engine Roundtable on May 11, 2026, Google's FAQ search appearance, the FAQ report and Rich Results Test support were set to go in June 2026, and Search Console API support in August 2026. Google's John Mueller said no changes are needed and sites can remove the markup if they want. The visible FAQ is a different matter: short questions with direct answers are exactly the shape AI answers quote, which is why every post on this blog ends with one. Bing has not announced a similar change, so existing FAQPage markup can stay.</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Schema type</th><th>Put it on</th><th>Google requires</th><th>Status in 2026</th></tr></thead>
+<tbody>
+<tr><td>LocalBusiness</td><td>Home or contact page</td><td>name, address</td><td>Supported; add it</td></tr>
+<tr><td>Product</td><td>Each priced product or package page</td><td>name + offers, review or aggregateRating</td><td>Supported; add it</td></tr>
+<tr><td>Article / BlogPosting</td><td>Every post</td><td>None required</td><td>Supported; add it</td></tr>
+<tr><td>FAQPage</td><td>Pages with a visible FAQ</td><td>n/a</td><td>No Google rich result since May 7, 2026; optional</td></tr>
+</tbody>
+</table></div>
+
+<p class="dd-kicker">Move 06 · Verify</p>
+<h2 id="validate">Validate it and keep it true</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>A two-tool check after every change, plus a monthly facts audit.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Wrong schema is worse than none: it spreads a wrong price or hour with confidence.</p></div>
+<div><span class="dd-lab">Do this</span><p>Validate, compare against the page, then re-check when prices or hours change.</p></div>
+</div>
+<p>Run the page through Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> for Google features and the <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a> for general schema.org errors. Google's general guidelines are strict on one point: "Don't mark up content that is not visible to readers of the page." Markup that breaks the guidelines can lose rich result eligibility. For reference, check the documentation <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener">here</a>.</p>
+<p>Most website builders have a box for head or header code; paste the script there. If you add pages often, ask whoever builds the site to generate Article schema from each post's own title, image and dates, so it never drifts from what readers see.</p>
+
+<div class="dd-bottom"><span class="dd-note-label">Dijae's rule</span><p>Schema is a label, not a lever. Label only what is true and visible, and spend your real effort on the page itself.</p></div>
+<div class="dd-table-wrap"><table class="dd-check">
+<thead><tr><th></th><th>Schema decision checklist</th></tr></thead>
+<tbody>
+<tr><td></td><td>Name, address, phone and hours match on the site, Google Business Profile and Facebook Page</td></tr>
+<tr><td></td><td>LocalBusiness on the home or contact page, using the most specific type</td></tr>
+<tr><td></td><td>Product on every priced page, with the price that is visible on that page</td></tr>
+<tr><td></td><td>Article on every post, with a real author page and both dates</td></tr>
+<tr><td></td><td>No ratings, prices or FAQs in markup that readers can't see</td></tr>
+<tr><td></td><td>Zero errors in the Rich Results Test and the Schema Markup Validator</td></tr>
+<tr><td></td><td>Re-checked whenever prices, hours or authors change</td></tr>
+</tbody>
+</table></div>
+<p><b>Success metric:</b> every key page passes both validators with zero errors, and a monthly spot check finds no fact that differs between the page, the markup and your profiles.</p>
+<p>An honest limitation: the evidence on schema and AI citations is young. The Ahrefs study measured pages that were already cited, over 30 days, with schema types pooled, so it cannot rule out small or slow effects, and OpenAI has not said how ChatGPT treats markup. Treat schema as cheap, low-risk hygiene, not as the reason you will or won't be cited.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Does schema markup help AI search?</h3>
+<p>It helps machines read your facts accurately, and Microsoft says schema helps its AI systems understand content. But a May 2026 Ahrefs study of 1,885 pages found no major increase in AI citations after adding schema, and Google says no special schema is needed for AI Overviews or AI Mode.</p>
+<h3>Does ChatGPT use structured data?</h3>
+<p>OpenAI has not published whether ChatGPT search reads structured data. In the Ahrefs study, ChatGPT citations changed by +2.2% after pages added schema, which was not statistically different from zero.</p>
+<h3>Should I remove FAQ schema now that FAQ rich results are gone?</h3>
+<p>You don't need to. Google said no changes are needed and sites can remove it if they want. Keep the visible FAQ section, because short questions with direct answers are easy for AI answers to quote.</p>
+<h3>What is the best schema for a small local business?</h3>
+<p>LocalBusiness, using the most specific subtype (for example Restaurant or DaySpa), with name, address, telephone, hours and URL that match your Google Business Profile exactly.</p>
+<h3>Do I need a developer to add schema?</h3>
+<p>Not always. You can paste a JSON-LD script into your site's head code box and test it with Google's Rich Results Test. For sites that publish often, have schema generated automatically from each page's own content.</p>
+
+<div class="dd-cta">
+<p class="dd-cta-title">Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href="https://grow.dijaedadula.com/newsletter">Subscribe</a>. Want your site, profiles and chat assistant to tell the same story? <a href="https://www.dijaedadula.com/book">Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class="dd-refs">
+<li><a href="https://ahrefs.com/blog/schema-ai-citations/" target="_blank" rel="noopener">Linehan and Guan: We Tracked 1,885 Pages Adding Schema. AI Citations Barely Moved</a>, Ahrefs, May 11, 2026.</li>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI features and your website</a>, Google Search Central, last updated December 10, 2025.</li>
+<li><a href="https://about.ads.microsoft.com/en/blog/post/october-2025/optimizing-your-content-for-inclusion-in-ai-search-answers" target="_blank" rel="noopener">Madhavan: Optimizing your content for inclusion in AI search answers</a>, Microsoft Advertising blog, October 8, 2025.</li>
+<li><a href="https://www.seroundtable.com/schema-llms-copilot-bing-microsoft-39093.html" target="_blank" rel="noopener">Microsoft Confirms Schema Helps Its LLMs (Copilot) Understand Your Content</a>, Search Engine Roundtable, March 20, 2025.</li>
+<li><a href="https://www.seroundtable.com/google-drops-faq-rich-results-41298.html" target="_blank" rel="noopener">Google Search Drops FAQ Rich Results In Search and Search Console</a>, Search Engine Roundtable, May 11, 2026.</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener">Local business (LocalBusiness) structured data</a>, Google Search Central, last updated September 12, 2026.</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/product-snippet" target="_blank" rel="noopener">Product snippet structured data</a>, Google Search Central, last updated September 8, 2026.</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/article" target="_blank" rel="noopener">Article structured data</a>, Google Search Central, last updated September 8, 2026.</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener">General structured data guidelines</a>, Google Search Central, last updated July 10, 2026.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class="dd-more">
+<li><a href="https://www.dijaedadula.com/write-content-for-ai-search">How to Write Content for AI Search That Gets Quoted</a></li>
+<li><a href="https://www.dijaedadula.com/what-is-generative-engine-optimization">What Is Generative Engine Optimization (GEO)?</a></li>
+<li><a href="https://www.dijaedadula.com/how-ai-assistants-recommend-businesses">How AI Assistants Decide Which Businesses to Recommend</a></li>
+<li><a href="https://www.dijaedadula.com/blog">See all posts on the blog</a></li>
+</ul>
+</div>
