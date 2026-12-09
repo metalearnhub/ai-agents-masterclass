@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "restaurant-chatbot-messenger",
+   "title": "AI for Restaurants and Cafés: Reservations, Orders and FAQs in Messenger",
+   "blurb": "How a Messenger chatbot answers menu questions, takes bookings and orders, handles reminders after 24 hours, and hands allergies to staff."
+  },
+  {
    "slug": "schema-markup-ai-search",
    "title": "Schema Markup for AI Search: LocalBusiness, FAQ, Product and Article Explained",
    "blurb": "What structured data still does for AI search in 2026, what it doesn't, and copy-ready JSON-LD for local, product and article pages."
