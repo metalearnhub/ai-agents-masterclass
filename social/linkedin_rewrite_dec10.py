@@ -16,7 +16,7 @@ It also became the test: did the agent follow the steps?
 
 Write the SOP before you write the prompt.
 
-(Illustrative example.)
+
 
 #AIAgents #SOP #ProcessImprovement"""),
 
@@ -161,7 +161,7 @@ The tool wasn't the problem. Zapier, Make, n8n and others can all connect your a
 
 An automation nobody can fix is a liability, not an asset.
 
-(Illustrative example.)
+
 
 #Automation #NoCode #Operations"""),
 

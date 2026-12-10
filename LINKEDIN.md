@@ -13,7 +13,7 @@
 ## Format rotation (Dijae, Dec 10 2026)
 Same voice (calm, enterprise, plain English), but every post uses a different structure, tone and ending so the feed never looks repetitive. Never use the same format twice in a row; record it in posts.json as `"format"`.
 1. Contrarian take: one bold claim, 3 short paragraphs defending it, no list. Ends on a statement.
-2. Mini case: "Imagine a ..." story in 5-6 lines, then the lesson. Always labelled "(Illustrative example.)". No invented clients or numbers.
+2. Mini case: "Imagine a ..." story in 5-6 lines, then the lesson. Open with "Imagine ..." so it reads as a scenario; no extra label line, no invented clients or numbers. Every post must be copy-paste ready: no brackets, notes or placeholders.
 3. Before / After: two short labelled blocks (what most do vs what works). Ends on the principle.
 4. Myth vs Reality: three Myth/Reality pairs, then one closing line.
 5. The one question: one diagnostic question for owners, why it matters, the answer pattern. Ends by handing the question back.
