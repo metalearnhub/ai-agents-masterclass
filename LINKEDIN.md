@@ -10,6 +10,9 @@
 - Confidentiality: zero-hit scan for the private-engagement terms listed in the private project instructions before publishing.
 - Stats must come from a primary source opened in the session. HBR 2011 speed-to-lead figures are paywalled: cite only its conclusion.
 
+## Photo creatives (Dijae, Dec 10 2026)
+Besides the diagram and illustration creatives, each new post gets a `photo` (Pexels stock photo with a real person, 1080x1350, re-hosted on Webcake's CDN so the /px/ proxy can export it) and an `artSub` subtitle (one short line). The content bank app draws four layouts in the browser from photostyles.js, all keeping the pillar label, the `artTitle` title, the subtitle and the DIJAE DADULA pill: Spotlight (full-bleed photo, green bar), Split (photo top, dark panel), Frame (title top, framed photo), Circle (photo in a green ring). Rotate layouts across posts; never the same layout two posts in a row. Photos are toned down (slight grayscale, darker) to stay on the dark theme. Never use a photo of a known public figure or a photo with a prominent third-party brand.
+
 ## Format rotation (Dijae, Dec 10 2026)
 Same voice (calm, enterprise, plain English), but every post uses a different structure, tone and ending so the feed never looks repetitive. Never use the same format twice in a row; record it in posts.json as `"format"`.
 1. Contrarian take: one bold claim, 3 short paragraphs defending it, no list. Ends on a statement.
