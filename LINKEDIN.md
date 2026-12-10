@@ -10,6 +10,18 @@
 - Confidentiality: zero-hit scan for the private-engagement terms listed in the private project instructions before publishing.
 - Stats must come from a primary source opened in the session. HBR 2011 speed-to-lead figures are paywalled: cite only its conclusion.
 
+## Format rotation (Dijae, Dec 10 2026)
+Same voice (calm, enterprise, plain English), but every post uses a different structure, tone and ending so the feed never looks repetitive. Never use the same format twice in a row; record it in posts.json as `"format"`.
+1. Contrarian take: one bold claim, 3 short paragraphs defending it, no list. Ends on a statement.
+2. Mini case: "Imagine a ..." story in 5-6 lines, then the lesson. Always labelled "(Illustrative example.)". No invented clients or numbers.
+3. Before / After: two short labelled blocks (what most do vs what works). Ends on the principle.
+4. Myth vs Reality: three Myth/Reality pairs, then one closing line.
+5. The one question: one diagnostic question for owners, why it matters, the answer pattern. Ends by handing the question back.
+6. Dialogue: owner question in quotes, short back-and-forth answers. Ends on a reframe.
+7. Numbered playbook: 1-2-3-4 steps (replaces the old arrow list; use at most 1 in 6 posts). Ends with "Save this ..." or a statement.
+8. Data point: one statistic from a source opened in the same session, with the source in the first comment, then what it means for a small business.
+Endings rotate: question, statement, choice, "save this". Do not end every post with a question. Same hard rules: under 1,300 characters, 3 hashtags, links only in the first comment, confidentiality scan.
+
 ## Calendar
 
 | # | Date | Pillar | Hook | Blog post (first comment) | Matching upcoming blog (autopilot) |
