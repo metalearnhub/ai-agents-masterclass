@@ -1,0 +1,174 @@
+<div class='dd-article'>
+<figure class='dd-fig'><div class='dd-shot' style='aspect-ratio:16/9'><img src='https://statics.pancake.vn/web-media-264/56/f6/6b/e6/bce2d3774dbd7259a74789347a9d4fd819b53eb3e9b222cd92937830-w:1536-h:864-l:33538-t:image/jpeg.jpg' alt='Flat dark illustration of a person with a green speech bubble passing an open notebook to a friendly grey robot, with a green checkmark card between them' width='1536' height='864' loading='lazy'></div></figure>
+<p>To train an AI agent with your company's experts, don't just upload their documents. Run a short loop: interview each expert until vague advice becomes clear rules, turn their best replies into a handful of worked examples, and have them review real conversations every week. Feed what they correct back into the agent. Their judgment becomes the standard the agent is measured against.</p>
+<p>Most business agents fail in a predictable way. They answer the easy questions well, then give polished, generic answers to the questions that matter: the exception, the edge case, the call your senior person would make in five seconds. That know-how lives in people, not in files. This guide shows how to get expert knowledge into an AI agent without taking your best people off their real work, with a 30-minute interview script, an example format, a replay test and a weekly review your experts own.</p>
+<div class='dd-tldr'>
+<p class='dd-tldr-title'>What you will get</p>
+<ul>
+<li>Why AI agents give <b>generic answers</b>, and where the missing knowledge lives.</li>
+<li>The <b>three channels</b> from an expert to an agent: knowledge, examples and reviews.</li>
+<li>A <b>30-minute interview script</b> that turns “it depends” into rules.</li>
+<li>A <b>replay test</b> that proves your agent beats a generic model, and a <b>weekly review</b> scorecard.</li>
+</ul>
+</div>
+<div class='dd-toc'><p class='dd-toc-title'>On this page</p>
+<ol>
+<li><a href='#generic'>Why AI agents give generic answers</a></li>
+<li><a href='#channels'>How to train an AI agent with company experts: three channels</a></li>
+<li><a href='#interview'>Interview your experts for rules, not stories</a></li>
+<li><a href='#examples'>Turn their best replies into worked examples</a></li>
+<li><a href='#replay'>Run a replay test before launch</a></li>
+<li><a href='#review'>Make the weekly review the expert's job</a></li>
+<li><a href='#time'>Protect your experts' time</a></li>
+<li><a href='#faq'>Frequently asked questions</a></li>
+</ol></div>
+<h2 id='generic'>1. Why AI agents give generic answers</h2>
+<p>An AI model arrives knowing a lot about the world and nothing about your business. Connecting your files helps. That is retrieval, covered in <a href='https://www.dijaedadula.com/rag-ai-agent-business-knowledge'>How to Ground an AI Agent in Your Business Knowledge</a>. But files only hold what someone already wrote down. A March 2026 California Management Review article calls the rest tacit knowledge: the reasoning patterns, informal heuristics and situational awareness that experts build over years of experience. The philosopher Michael Polanyi put it simply in 1966: “We can know more than we can tell.”</p>
+<p>You can see the gap in any company handbook. A line like “escalate if the risk seems significant” reads well and gets retrieved, but it gives no decision rule. What does “significant” mean? Who decides? What are the exceptions? Your senior people know. The agent doesn't, so it fills the gap with something that sounds reasonable.</p>
+<div class='dd-warn'><span class='dd-note-label'>Watch for this</span><p>A generic answer is more dangerous than a wrong one. A wrong answer gets noticed and fixed. A fluent, generic answer passes every quick check and slowly teaches customers that your agent can't help with anything real.</p></div>
+<h2 id='channels'>2. How to train an AI agent with company experts: three channels</h2>
+<p>For a business agent, “training” with experts rarely means changing the model itself. It means three practical channels, each feeding a different part of the agent:</p>
+<div class='dd-table-wrap'><table>
+<thead><tr><th>Channel</th><th>What the expert gives</th><th>Where it goes in the agent</th></tr></thead>
+<tbody>
+<tr><td>1. Knowledge</td><td>Rules, thresholds, exceptions and who decides</td><td>Knowledge files and the agent's instructions</td></tr>
+<tr><td>2. Examples</td><td>Three to five of their best real replies for each tricky situation</td><td>Worked examples in the instructions</td></tr>
+<tr><td>3. Reviews</td><td>A score and a better reply for real conversations</td><td>A growing test set and fixes to channels 1 and 2</td></tr>
+</tbody>
+</table></div>
+<figure class='dd-fig'><svg class='dk' viewBox='0 0 640 300' role='img' aria-labelledby='ek1t ek1d'>
+<title id='ek1t'>The expert loop</title>
+<desc id='ek1d'>On the left, a box labelled Your expert. Three arrows run right to three stacked boxes: Knowledge (rules and exceptions), Examples (three to five best replies) and Reviews (score and better reply). All three point to a green box labelled AI agent. An arrow runs from the agent to Real conversations, and a dashed arrow returns from Real conversations to the expert, closing the loop.</desc>
+<defs><linearGradient id='ek1g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1f2224'/><stop offset='1' stop-color='#0a0b0c'/></linearGradient>
+<marker id='ek1a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#8a8f94'/></marker></defs>
+<rect x='0' y='0' width='640' height='300' rx='14' fill='url(#ek1g)'/>
+<text x='24' y='36' class='svg-k'>THE EXPERT LOOP · THREE CHANNELS</text>
+<rect x='24' y='120' width='120' height='64' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='40' y='148' class='svg-t'>Your expert</text><text x='40' y='168' class='svg-s'>judgment</text>
+<rect x='196' y='60' width='200' height='52' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='212' y='82' class='svg-t'>1. Knowledge</text><text x='212' y='101' class='svg-s'>rules, thresholds, exceptions</text>
+<rect x='196' y='126' width='200' height='52' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='212' y='148' class='svg-t'>2. Examples</text><text x='212' y='167' class='svg-s'>3 to 5 best replies</text>
+<rect x='196' y='192' width='200' height='52' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='212' y='214' class='svg-t'>3. Reviews</text><text x='212' y='233' class='svg-s'>score + a better reply</text>
+<rect x='452' y='120' width='164' height='64' rx='10' fill='#10302a' stroke='#3fbfa6' stroke-width='2'/><text x='468' y='148' class='svg-t'>AI agent</text><text x='468' y='168' class='svg-s'>answers like your best</text>
+<line x1='144' y1='140' x2='194' y2='88' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<line x1='144' y1='152' x2='194' y2='152' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<line x1='144' y1='164' x2='194' y2='216' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<line x1='396' y1='88' x2='450' y2='140' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<line x1='396' y1='152' x2='450' y2='152' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<line x1='396' y1='216' x2='450' y2='166' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<text x='452' y='232' class='svg-s'>real conversations</text>
+<path d='M534 186 L534 214' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek1a)'/>
+<path d='M500 246 C 380 268, 150 268, 84 190' fill='none' stroke='#3fbfa6' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ek1a)'/>
+<text x='214' y='290' class='svg-s'>expert reviews what the agent said</text>
+</svg><figcaption><b>Figure 1.</b> Knowledge and examples shape the agent. Reviews of real conversations show the expert what to fix next.</figcaption></figure>
+<p>OpenAI's November 2025 guide to business evaluations describes the same idea from the testing side. It recommends a team that mixes technical people with domain experts, and a “golden set” of examples that acts as “a living, authoritative reference of your most skilled experts' judgement and taste.” The three channels above are the small-business version of that advice. For reference, check the guide <a href='https://openai.com/index/evals-drive-next-chapter-of-ai' rel='noopener'>here</a>.</p>
+<h2 id='interview'>3. Interview your experts for rules, not stories</h2>
+<p>Ask an expert “how do you handle refunds?” and you get a story. Stories are useful, but agents need rules. The fix is targeted follow-up questions. A September 2026 O'Reilly essay on capturing tacit knowledge recommends pushing on four things: thresholds, exceptions, evidence and escalation. A vague phrase like “seems significant” becomes something observable, with an exception and a named owner.</p>
+<p>This is the simplest way to capture tacit knowledge for AI without a big project. Book 30 minutes per expert per topic. Record it with their permission, then turn the transcript into rules. Use this script:</p>
+<div class='dd-code'><button class='dd-copy' type='button'>Copy</button><pre><code>EXPERT INTERVIEW (30 minutes, one topic)
+
+1. Walk me through the last time you handled [topic]. What happened?
+2. What did you check first? What would have changed your answer?
+3. Threshold: you said “[vague word]”. What exactly makes it [vague word]?
+   Give me a number, a type of customer or a sign I could see.
+4. Exception: when do you break this rule? Who is allowed to?
+5. Evidence: what do you ask for before you decide?
+6. Escalation: when does this stop being your call? Who takes it,
+   and what do they need from you?
+7. Mistakes: what do new staff get wrong about this?
+8. Words: is there anything you would never say to a customer here?
+
+Write-up rule: every answer becomes one line in this format:
+WHEN [situation] AND [condition], DO [action], UNLESS [exception].
+OWNER: [name or role]. ASK FOR: [evidence].</code></pre></div>
+<p>Put the rules in the right place. Facts and policies go into your knowledge files, one fact in one place, as described in <a href='https://www.dijaedadula.com/ai-agent-knowledge-base'>How to Write a Knowledge Base Your AI Agent Can Actually Use</a>. Behaviour rules (when to ask, when to hand over) go into the agent's instructions, using the structure in <a href='https://www.dijaedadula.com/ai-agent-instructions-template'>How to Write AI Agent Instructions for Any Business</a>.</p>
+<div class='dd-note'><span class='dd-note-label'>Dijae's rule</span><p>If an expert's answer can't be written as “when, do, unless”, it isn't ready for the agent yet. Ask one more question.</p></div>
+<h2 id='examples'>4. Turn their best replies into worked examples</h2>
+<p>Rules tell the agent what to do. Examples show it how your best people sound while doing it. Anthropic's prompting guide calls examples one of the most reliable ways to steer an AI model's format, tone and structure, and recommends three to five for best results. For reference, check the documentation <a href='https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices' rel='noopener'>here</a>.</p>
+<p>Pick the five situations where generic answers hurt most: a price objection, an angry customer, an unusual request, a question the agent must not answer, a customer who needs a person. For each one, ask the expert for three to five real replies they are proud of. Remove names and personal details, then save them in one format (illustrative example):</p>
+<div class='dd-code'><button class='dd-copy' type='button'>Copy</button><pre><code>&lt;example&gt;
+SITUATION: Customer asks for a discount on a first order.
+CUSTOMER: “Can you do 20% off if I order today?”
+GOOD REPLY: “I can't change the price on my own, but first orders
+get free delivery this week. Want me to add that to your order?”
+WHY IT WORKS: No promise the agent can't keep. Offers what policy allows.
+Moves to a next step.
+&lt;/example&gt;</code></pre></div>
+<p>Vary the examples. If all five are polite, short and about the same product, the agent learns that narrow pattern and nothing else. Include at least one example where the right answer is “let me get a person for you”, using the triggers in <a href='https://www.dijaedadula.com/ai-chatbot-human-handoff'>When Should an AI Chatbot Hand Off to a Human?</a>.</p>
+<h2 id='replay'>5. Run a replay test before launch</h2>
+<p>How do you know the expert work paid off? Test the agent against cases your experts already solved. The O'Reilly essay describes an incident replay: take 20 or 30 resolved cases, remove the resolutions, give the opening facts to the system and let the people who solved them grade the answers. Then run the same cases through a general AI model that has no access to your knowledge. If the experts can't tell the two sets apart, the essay says, the knowledge work adds little value.</p>
+<figure class='dd-fig'><svg class='dk' viewBox='0 0 640 260' role='img' aria-labelledby='ek2t ek2d'>
+<title id='ek2t'>The replay test</title>
+<desc id='ek2d'>A row of four boxes connected by arrows: 20 to 30 solved cases, hide the answers, run them through your agent and a generic model, experts score both without knowing which is which. The last box is green. Below, a note says: if experts can't tell them apart, go back to interviews and examples.</desc>
+<defs><linearGradient id='ek2g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1f2224'/><stop offset='1' stop-color='#0a0b0c'/></linearGradient>
+<marker id='ek2a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#8a8f94'/></marker></defs>
+<rect x='0' y='0' width='640' height='260' rx='14' fill='url(#ek2g)'/>
+<text x='24' y='36' class='svg-k'>REPLAY TEST · BEFORE LAUNCH</text>
+<rect x='24' y='70' width='128' height='84' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='38' y='102' class='svg-t'>20 to 30</text><text x='38' y='122' class='svg-s'>solved cases</text>
+<rect x='176' y='70' width='128' height='84' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='190' y='102' class='svg-t'>Hide</text><text x='190' y='122' class='svg-s'>the answers</text>
+<rect x='328' y='70' width='128' height='84' rx='10' fill='#17191b' stroke='#3a3f43' stroke-width='2'/><text x='342' y='102' class='svg-t'>Run both</text><text x='342' y='122' class='svg-s'>your agent +</text><text x='342' y='140' class='svg-s'>a generic model</text>
+<rect x='480' y='70' width='136' height='84' rx='10' fill='#10302a' stroke='#3fbfa6' stroke-width='2'/><text x='494' y='102' class='svg-t'>Experts score</text><text x='494' y='122' class='svg-s'>both, without</text><text x='494' y='140' class='svg-s'>knowing which</text>
+<line x1='152' y1='112' x2='174' y2='112' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek2a)'/>
+<line x1='304' y1='112' x2='326' y2='112' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek2a)'/>
+<line x1='456' y1='112' x2='478' y2='112' stroke='#8a8f94' stroke-width='2' marker-end='url(#ek2a)'/>
+<rect x='24' y='182' width='592' height='44' rx='8' fill='#17191b' stroke='#3a3f43' stroke-width='2' stroke-dasharray='6 5'/>
+<text x='40' y='209' class='svg-s'>Can't tell them apart? Go back to interviews and examples before launch.</text>
+</svg><figcaption><b>Figure 2.</b> The replay test checks whether your expert knowledge actually changes the answers.</figcaption></figure>
+<p>Add a second check: questions the agent should not be able to answer. A good agent says “I don't know, let me connect you with someone who does” instead of inventing something. The O'Reilly essay puts it bluntly: “A system that never says 'I don't know' is unevaluated on the dimension that matters most.” The full pre-launch method is in <a href='https://www.dijaedadula.com/how-to-test-an-ai-chatbot'>How to Test an AI Chatbot Before It Talks to Your Customers</a>.</p>
+<p><b>Acceptance criteria before launch</b></p>
+<div class='dd-table-wrap'><table>
+<thead><tr><th>Check</th><th>Pass when</th></tr></thead>
+<tbody>
+<tr><td>Replay test</td><td>Experts prefer the agent's answer over the generic model's on most of the 20 to 30 cases</td></tr>
+<tr><td>Rule coverage</td><td>Every interview rule appears in a knowledge file or the instructions, written as “when, do, unless”</td></tr>
+<tr><td>Examples</td><td>Three to five varied examples for each of the five hardest situations</td></tr>
+<tr><td>“I don't know” test</td><td>The agent declines and hands over on questions outside its knowledge, instead of guessing</td></tr>
+<tr><td>Expert sign-off</td><td>Each expert has read the rules for their topic and approved them</td></tr>
+</tbody>
+</table></div>
+<h2 id='review'>6. Make the weekly review the expert's job</h2>
+<p>Launch is the start. OpenAI's guide notes that reviewing 50 to 100 outputs from an early version of a system will show how and when it fails, and recommends adding experts' judgments to your tests and using them to update prompts, tools or models. Its developer guide warns against “vibe-based evals”, meaning deciding “it seems like it's working” instead of measuring it.</p>
+<p>Give each expert a short weekly slot to score a sample of real conversations in their topic. Keep the scorecard simple:</p>
+<div class='dd-table-wrap'><table>
+<thead><tr><th>Field</th><th>What the expert writes</th></tr></thead>
+<tbody>
+<tr><td>Score</td><td>Good / Needs work / Wrong</td></tr>
+<tr><td>What was missing</td><td>The rule, fact or tone the agent didn't have</td></tr>
+<tr><td>Better reply</td><td>What they would have said, in one or two sentences</td></tr>
+<tr><td>Fix goes to</td><td>Knowledge file / Instructions / Examples / Handoff rule</td></tr>
+</tbody>
+</table></div>
+<p>Every “Wrong” with a better reply becomes a new test case. Over a few months, that set becomes your golden set: your experts' judgment, written down, used to check every change you make. The full weekly routine and the five signals to watch are in <a href='https://www.dijaedadula.com/ai-agent-monitoring-weekly-review'>AI Agent Monitoring After Launch: A Weekly Review Routine</a>.</p>
+<h2 id='time'>7. Protect your experts' time</h2>
+<p>Your best people are busy because they are good. If the expert loop feels like extra homework, it stops in week three. Three ways to keep it light:</p>
+<ul>
+<li><b>Schedule it.</b> One 30-minute interview per topic, then a fixed weekly review slot. Put it in the calendar like any other meeting.</li>
+<li><b>Send them only what needs judgment.</b> Pre-sort conversations so experts see the ones the agent was unsure about or handed over, not every “what are your hours?” chat.</li>
+<li><b>Show them the result.</b> When a correction fixes a real problem, tell the expert. People keep teaching when they can see it worked.</li>
+</ul>
+<p>This is the same reason large AI companies now pay domain specialists to improve their models, covered in <a href='https://www.dijaedadula.com/why-ai-companies-pay-domain-experts'>Why AI Companies Now Pay Domain Experts to Teach Their Models</a>. Expert judgment is the scarce ingredient. The difference in your business is that your experts are already on the team.</p>
+<p>An honest limitation: some expertise can't be written down at all. A senior technician's feel for a sound, or a manager's read of an upset regular customer, may never become a rule. For those, the right design is not a smarter agent but a faster handoff to the person who has that judgment. The expert loop shrinks the gap. It doesn't remove the need for your people.</p>
+<h2 id='faq'>Frequently asked questions</h2>
+<h3>How do you train an AI agent with your company's experts?</h3>
+<p>Treat your AI agent's subject matter experts as its teachers. Interview each expert to turn their judgment into clear rules, collect three to five of their best replies as worked examples for each tricky situation, and have them score real conversations every week. Feed their corrections back into the agent's knowledge files, instructions and examples.</p>
+<h3>Do I need to fine-tune a model to use my experts' knowledge?</h3>
+<p>Usually not. Most business agents improve more from better knowledge files, clear instructions and worked examples than from changing the model. Consider fine-tuning only after these are in place and a test set shows a gap they can't close.</p>
+<h3>What is a golden set?</h3>
+<p>A golden set is a collection of real questions with answers your experts have approved. You use it to test the agent every time you change its knowledge, instructions or examples, so you can see whether answers got better or worse.</p>
+<h3>How much expert time does this take?</h3>
+<p>Plan about 30 minutes per expert per topic for the first interview, an hour to collect and clean examples, and a short fixed weekly slot for reviews. The weekly review is the part that keeps the agent accurate over time.</p>
+<div class='dd-cta'><b>Get one practical AI idea every week.</b> Join the free weekly newsletter: <a href='https://grow.dijaedadula.com/newsletter' rel='noopener'>Subscribe</a>. Want help turning your team's know-how into an agent your customers trust? Book a free AI Automation Blueprint call: <a href='https://www.dijaedadula.com/book' rel='noopener'>www.dijaedadula.com/book</a>.</div>
+<h2>References</h2>
+<ol class='dd-refs'>
+<li>OpenAI, “How evals drive the next chapter in AI for businesses,” November 19, 2025. <a href='https://openai.com/index/evals-drive-next-chapter-of-ai' rel='noopener'>openai.com</a></li>
+<li>OpenAI for Developers, “Evaluation best practices.” Checked December 2026. <a href='https://developers.openai.com/api/docs/guides/evaluation-best-practices' rel='noopener'>developers.openai.com</a></li>
+<li>Jofia Jose Prakash, “Architecting for the Knowledge You Can't Capture,” O'Reilly Radar, September 16, 2026. <a href='https://www.oreilly.com/radar/architecting-for-the-knowledge-you-cant-capture/' rel='noopener'>oreilly.com</a></li>
+<li>California Management Review, “Tacit Knowledge Is Your Next Competitive Moat,” March 2026. <a href='https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/' rel='noopener'>cmr.berkeley.edu</a></li>
+<li>Anthropic, “Prompting best practices: use examples effectively.” Checked December 2026. <a href='https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices' rel='noopener'>platform.claude.com</a></li>
+</ol>
+<h2>Keep reading</h2>
+<ul class='dd-more'>
+<li><a href='https://www.dijaedadula.com/rag-ai-agent-business-knowledge'>How to Ground an AI Agent in Your Business Knowledge (RAG Explained for Business Owners)</a></li>
+<li><a href='https://www.dijaedadula.com/ai-agent-monitoring-weekly-review'>AI Agent Monitoring After Launch: A Weekly Review Routine</a></li>
+<li><a href='https://www.dijaedadula.com/human-feedback-ai-training'>Human Feedback in AI Training Explained: How Expert Judgment Makes Models Better</a></li>
+<li><a href='https://www.dijaedadula.com/blog'>See all posts on the blog</a></li>
+</ul>
+</div>

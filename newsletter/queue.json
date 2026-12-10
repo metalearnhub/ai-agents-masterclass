@@ -295,6 +295,11 @@
    "slug": "restaurant-chatbot-messenger",
    "title": "AI for Restaurants and Cafés: Reservations, Orders and FAQs in Messenger",
    "blurb": "How a Messenger chatbot answers menu questions, takes bookings and orders, handles reminders after 24 hours, and hands allergies to staff."
+  },
+  {
+   "slug": "expert-knowledge-ai-agent",
+   "title": "Your Experts Are Your AI's Best Teachers: Turning Team Know-How Into Better Business Agents",
+   "blurb": "An interview script, worked examples, a replay test and a weekly review that turn your team's know-how into a better AI agent."
   }
  ],
  "sent": [
