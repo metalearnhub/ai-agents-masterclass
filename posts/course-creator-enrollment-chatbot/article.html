@@ -1,0 +1,193 @@
+<div class="dd-article dd-b">
+<!--COVER-->
+<div class="dd-brief">
+<p class="dd-brief-title">The 60-second brief</p>
+<ol>
+<li>Most questions before someone enrolls are about logistics and reassurance: is this course for me, what does it cost, when does it run, how do I get access, what if it doesn't work out. An enrollment chatbot can answer all of them from pages you already have.</li>
+<li>Keep the bot's scope narrow. MIT Sloan's <a href="https://mitsloanedtech.mit.edu/support/how-to-use-the-canvas-course-bot-as-a-student" target="_blank" rel="noopener">Course Bot pilot</a> in Canvas was built to answer logistics such as due dates, schedules and office hours, and sent anything more complex to the teaching team.</li>
+<li>Money, exceptions and promises stay with a person: installment requests, refunds, scholarships, team enrollments, and any question about what results a student will get.</li>
+</ol>
+<p class="dd-decision">Decision: launch an enrollment chatbot that answers from one source document, sends buyers to checkout, confirms access, and hands money and exceptions to a named person.</p>
+</div>
+<div class="dd-tiles">
+<div class="dd-tile"><b>5</b><span>question types to map before you build: fit, price and payment, schedule and format, access, refunds</span></div>
+<div class="dd-tile"><b>24 hours</b><span>how long a Facebook Page can send normal messages after a person's last message (Meta Messenger policy)</span></div>
+<div class="dd-tile"><b>10</b><span>courses in early access to MIT Sloan's Course Bot pilot, Spring 2025, focused on logistics</span></div>
+</div>
+<p>This brief is for course creators, coaches with programs, and small online schools who answer the same enrollment questions in Messenger, Instagram and email every launch. It covers what an enrollment chatbot should handle, what it should never handle, and how to know it is working.</p>
+<nav class="dd-toc" aria-label="Table of contents">
+<p class="dd-toc-title">In this brief</p>
+<ol>
+<li><a href="#map">Move 01: Map the questions before you build</a></li>
+<li><a href="#source">Move 02: Write one source page the bot answers from</a></li>
+<li><a href="#path">Move 03: Build the path from question to paid access</a></li>
+<li><a href="#handoff">Move 04: Hand money and exceptions to a person</a></li>
+<li><a href="#measure">Move 05: Measure the enrollment chatbot weekly</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<p class="dd-kicker">Move 01 · Diagnose</p>
+<h2 id="map">Map the questions before you build</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>List every question people ask before they enroll, grouped into five types.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>The bot can only answer what you decided it should answer.</p></div>
+<div><span class="dd-lab">Do this</span><p>Pull the last 50 pre-sale chats and emails and sort them.</p></div>
+</div>
+<p>Before any tool, read your inbox. In most course businesses the same questions come back every launch, phrased a dozen ways. Sort them into five types and decide, for each, whether a bot or a person answers.</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 320" role="img" aria-labelledby="ce1t ce1d" xmlns="http://www.w3.org/2000/svg">
+<title id="ce1t">Enrollment question map: who answers each type of question</title>
+<desc id="ce1d">A scorecard with five rows. Fit questions, such as is this right for a beginner: bot answers from the course page, a person answers unclear cases. Price and payment: bot answers listed prices and methods, a person handles installments and discounts. Schedule and format: bot answers. Access and login: bot answers, a person fixes failed access. Refunds and guarantees: bot quotes the written policy, a person decides every refund.</desc>
+<defs><linearGradient id="ce1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="320" rx="14" fill="url(#ce1g)"/>
+<text x="24" y="32" class="svg-ax">EXHIBIT · ENROLLMENT QUESTION MAP</text>
+<text x="24" y="62" class="svg-ax">QUESTION TYPE</text><text x="250" y="62" class="svg-ax">BOT ANSWERS</text><text x="460" y="62" class="svg-ax">PERSON ANSWERS</text>
+<g stroke="#2e3a42" stroke-width="1"><line x1="24" y1="72" x2="616" y2="72"/><line x1="24" y1="120" x2="616" y2="120"/><line x1="24" y1="168" x2="616" y2="168"/><line x1="24" y1="216" x2="616" y2="216"/><line x1="24" y1="264" x2="616" y2="264"/></g>
+<text x="24" y="101" class="svg-num">Fit</text><rect x="250" y="84" width="190" height="26" rx="5" fill="#3fbfa6"/><text x="262" y="102" class="svg-s" fill="#0a0b0c" style="fill:#0a0b0c">From the course page</text><text x="460" y="101" class="svg-s">Unclear cases</text>
+<text x="24" y="149" class="svg-num">Price and payment</text><rect x="250" y="132" width="190" height="26" rx="5" fill="#3fbfa6"/><text x="262" y="150" class="svg-s" style="fill:#0a0b0c">Listed price and methods</text><text x="460" y="149" class="svg-s">Installments, discounts</text>
+<text x="24" y="197" class="svg-num">Schedule and format</text><rect x="250" y="180" width="190" height="26" rx="5" fill="#3fbfa6"/><text x="262" y="198" class="svg-s" style="fill:#0a0b0c">Dates, length, replays</text><text x="460" y="197" class="svg-s">Rarely needed</text>
+<text x="24" y="245" class="svg-num">Access and login</text><rect x="250" y="228" width="190" height="26" rx="5" fill="#3fbfa6"/><text x="262" y="246" class="svg-s" style="fill:#0a0b0c">How to log in</text><text x="460" y="245" class="svg-s">Failed access</text>
+<text x="24" y="293" class="svg-num">Refunds</text><rect x="250" y="276" width="190" height="26" rx="5" fill="#5f666b"/><text x="262" y="294" class="svg-s" style="fill:#ffffff">Quotes the written policy</text><text x="460" y="293" class="svg-num" style="fill:#4fd1b5">Every decision</text>
+</svg>
+<figcaption><b>Exhibit 1.</b> The bot answers from what is written down. A person decides anything that involves money or an exception.</figcaption>
+</figure>
+<p>Two question types need extra care. Fit questions ("I'm a complete beginner, is this for me?") are where a bot is tempted to say yes to everyone. Have it quote who the course is for and who it isn't for, straight from your sales page, and offer a person when the answer is unclear. Refund questions get the written policy, never a decision.</p>
+
+<p class="dd-kicker">Move 02 · Prepare</p>
+<h2 id="source">Write one source page the bot answers from</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>One document with every fact a student asks about before paying.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>A bot that reads three outdated pages gives three different answers.</p></div>
+<div><span class="dd-lab">Do this</span><p>Copy the template below and fill it from your sales page.</p></div>
+</div>
+<p>An enrollment chatbot is only as accurate as the page behind it. Write the facts once, in plain sentences, and update the page before every launch. The rules for writing it so an AI agent can use it are in <a href="https://www.dijaedadula.com/ai-agent-knowledge-base">How to Write a Knowledge Base Your AI Agent Can Actually Use</a>.</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>COURSE FACTS: [Course name]   Last updated: [date]
+
+Who it is for: [3 lines]
+Who it is NOT for: [3 lines]
+What you get: [modules, live sessions, community, templates]
+Format and schedule: [start date, length, live times + time zone, replays yes/no]
+Price: [price and currency]. Payment methods: [cards, e-wallets, bank transfer]
+Installments: ask a person.
+Access: [platform], login link sent to [email] within [time] after payment.
+Refund policy: [copy the exact written policy]. Refund decisions: a person.
+Results: we do not promise income or results. Answer: "Results depend on
+your situation and effort. Here is what the course covers: ..."
+Contact a person: [name], [hours]</code></pre></div>
+<p>The "Results" line matters more than it looks. A sales bot that improvises will happily promise outcomes you never wrote. Give it the exact sentence to use instead.</p>
+
+<p class="dd-kicker">Move 03 · Build</p>
+<h2 id="path">Build the path from question to paid access</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Answer, check fit, send the checkout link, confirm access.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Answering questions is support. Moving people to checkout is enrollment.</p></div>
+<div><span class="dd-lab">Do this</span><p>Connect payment to automatic access, so no one waits for a manual login.</p></div>
+</div>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 260" role="img" aria-labelledby="ce2t ce2d" xmlns="http://www.w3.org/2000/svg">
+<title id="ce2t">The enrollment path from first question to confirmed access</title>
+<desc id="ce2d">Five steps in a row: question, answer from the source page, fit check, checkout link, access confirmed. The last step is green. Below, a dashed branch shows that money questions and exceptions go to a person at any step.</desc>
+<defs><linearGradient id="ce2g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient>
+<marker id="ce2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8b98a3"/></marker></defs>
+<rect x="0" y="0" width="640" height="260" rx="14" fill="url(#ce2g)"/>
+<text x="24" y="32" class="svg-ax">EXHIBIT · THE ENROLLMENT PATH</text>
+<rect x="24" y="64" width="104" height="70" rx="10" fill="#17191b" stroke="#3a3f43" stroke-width="2"/><text x="36" y="96" class="svg-num">Question</text><text x="36" y="116" class="svg-s">any channel</text>
+<rect x="146" y="64" width="104" height="70" rx="10" fill="#17191b" stroke="#3a3f43" stroke-width="2"/><text x="158" y="96" class="svg-num">Answer</text><text x="158" y="116" class="svg-s">source page</text>
+<rect x="268" y="64" width="104" height="70" rx="10" fill="#17191b" stroke="#3a3f43" stroke-width="2"/><text x="280" y="96" class="svg-num">Fit check</text><text x="280" y="116" class="svg-s">one question</text>
+<rect x="390" y="64" width="104" height="70" rx="10" fill="#17191b" stroke="#3a3f43" stroke-width="2"/><text x="402" y="96" class="svg-num">Checkout</text><text x="402" y="116" class="svg-s">payment link</text>
+<rect x="512" y="64" width="104" height="70" rx="10" fill="#10302a" stroke="#3fbfa6" stroke-width="2"/><text x="524" y="96" class="svg-num">Access</text><text x="524" y="116" class="svg-s">login sent</text>
+<line x1="128" y1="99" x2="144" y2="99" stroke="#8b98a3" stroke-width="2" marker-end="url(#ce2a)"/>
+<line x1="250" y1="99" x2="266" y2="99" stroke="#8b98a3" stroke-width="2" marker-end="url(#ce2a)"/>
+<line x1="372" y1="99" x2="388" y2="99" stroke="#8b98a3" stroke-width="2" marker-end="url(#ce2a)"/>
+<line x1="494" y1="99" x2="510" y2="99" stroke="#8b98a3" stroke-width="2" marker-end="url(#ce2a)"/>
+<rect x="24" y="176" width="592" height="46" rx="8" fill="#17191b" stroke="#3a3f43" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="40" y="204" class="svg-s">At any step: installments, refunds, scholarships, teams or complaints go to a named person.</text>
+<path d="M320 136 L320 174" stroke="#8b98a3" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ce2a)"/>
+</svg>
+<figcaption><b>Exhibit 2.</b> The bot moves people from question to confirmed access. People step in wherever money or an exception appears.</figcaption>
+</figure>
+<p>Step 5 is the one most course creators skip. When payment and course access are connected, a student who pays at midnight gets their login at midnight. Course platforms such as Teachable can connect to chat and automation tools through Zapier, where a new enrollment triggers the next message. For reference, check the documentation <a href="https://zapier.com/apps/chatbot/integrations/teachable" target="_blank" rel="noopener">here</a>.</p>
+<p>Follow-up needs one rule. On Messenger, a Page can send normal messages for 24 hours after the person's last message in most cases, so the useful follow-up happens the same day. For reference, check the documentation <a href="https://developers.facebook.com/documentation/business-messaging/messenger-platform/policy" target="_blank" rel="noopener">here</a>. For later reminders, ask for an email address with clear consent. The trade-offs between channels are in <a href="https://www.dijaedadula.com/follow-up-channels">Email, Messenger, SMS or WhatsApp: Choosing the Right Channel for Automated Follow-Up</a>.</p>
+
+<p class="dd-kicker">Move 04 · Protect</p>
+<h2 id="handoff">Hand money and exceptions to a person</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>A short list of topics the bot never decides.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>One wrong promise about a refund costs more than a slow reply.</p></div>
+<div><span class="dd-lab">Do this</span><p>Route each one to a named person, during set hours, with the chat attached.</p></div>
+</div>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Topic</th><th>What the bot says</th><th>Who decides</th></tr></thead>
+<tbody>
+<tr><td>Installments or discounts</td><td>"Let me get [name] to check what's possible for you."</td><td>Owner or sales lead</td></tr>
+<tr><td>Refund requests</td><td>Quotes the written policy, then hands over</td><td>Owner</td></tr>
+<tr><td>Scholarships or hardship</td><td>Collects the request, hands over</td><td>Owner</td></tr>
+<tr><td>Team or company enrollment</td><td>Asks for team size and dates, hands over</td><td>Sales lead</td></tr>
+<tr><td>Questions about results or income</td><td>Uses the exact "Results" sentence from the source page</td><td>No one improvises</td></tr>
+<tr><td>Complaints</td><td>Apologizes once, hands over immediately</td><td>Owner or support</td></tr>
+</tbody>
+</table></div>
+<p>The person who takes over should see the whole conversation, so the student never repeats themselves. The setup is in <a href="https://www.dijaedadula.com/ai-chatbot-human-handoff">When Should an AI Chatbot Hand Off to a Human?</a>.</p>
+
+<p class="dd-kicker">Move 05 · Measure</p>
+<h2 id="measure">Measure the enrollment chatbot weekly</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Five numbers, checked every week of a launch.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>A busy inbox can hide a bot that answers fast but sells nothing.</p></div>
+<div><span class="dd-lab">Do this</span><p>Track them in one sheet and read 20 conversations alongside the numbers.</p></div>
+</div>
+<ul>
+<li><b>Time to first reply</b>, including nights and weekends.</li>
+<li><b>Answered without handoff</b>: the share of conversations the bot finished correctly.</li>
+<li><b>Checkout clicks</b> from the chat, per 100 conversations.</li>
+<li><b>Enrollments from chat</b>: paid students whose first contact was a conversation.</li>
+<li><b>Access problems</b>: students who paid but couldn't log in within the promised time.</li>
+</ul>
+<p>Speed matters most at the start of a conversation. Why the first minutes decide so much is covered in <a href="https://www.dijaedadula.com/lead-response-time">Lead Response Time: Why the First Five Minutes Decide Who Wins the Customer</a>.</p>
+
+<div class="dd-bottom"><span class="dd-note-label">Dijae's rule</span><p>Your enrollment bot sells the course you wrote down, not the course a student hopes for. If it isn't on the source page, the bot doesn't say it.</p></div>
+<div class="dd-table-wrap"><table class="dd-check">
+<thead><tr><th></th><th>Enrollment chatbot decision checklist</th></tr></thead>
+<tbody>
+<tr><td></td><td>The last 50 pre-sale questions are sorted into the five types</td></tr>
+<tr><td></td><td>One source page is written, dated and updated before each launch</td></tr>
+<tr><td></td><td>The bot has an exact sentence for questions about results or income</td></tr>
+<tr><td></td><td>Payment connects to automatic course access, tested with a real purchase</td></tr>
+<tr><td></td><td>Installments, refunds, scholarships, teams and complaints route to a named person</td></tr>
+<tr><td></td><td>20 test questions, including 5 tricky ones, answered correctly before launch</td></tr>
+<tr><td></td><td>The five weekly numbers are tracked in one sheet</td></tr>
+</tbody>
+</table></div>
+<p><b>Success metric:</b> during a launch, every enrollment question gets a correct first reply within a minute, and no paying student waits longer than your promised time for access.</p>
+<p>An honest limitation: an enrollment chatbot can't build trust that isn't there. If people don't yet believe the course will help them, fast answers won't change that. It works best for audiences who already know you and are deciding on logistics. For colder audiences, your content and your own voice still do the heavy lifting.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is an enrollment chatbot?</h3>
+<p>An enrollment chatbot answers the questions people ask before they join a course, such as price, schedule, access and refunds, and sends ready buyers to checkout. It answers from a source page you write and hands money and exceptions to a person.</p>
+<h3>Can a chatbot answer questions about the course content itself?</h3>
+<p>It can, but start with logistics. MIT Sloan's Course Bot pilot focused on logistical questions such as due dates and schedules, and pointed students to the teaching team for anything more complex. Add content questions later, only from material you have checked.</p>
+<h3>Should the chatbot handle refunds?</h3>
+<p>No. It should quote your written refund policy and hand the request to a person, who makes every refund decision.</p>
+<h3>Which channels should an enrollment chatbot cover?</h3>
+<p>Start where your enrollment questions already arrive, usually Messenger, Instagram or your website chat. Use one source page for all channels so every answer matches.</p>
+
+<div class="dd-cta">
+<p class="dd-cta-title">Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href="https://grow.dijaedadula.com/newsletter">Subscribe</a>. Planning your next launch and want enrollment questions answered while you sleep? <a href="https://www.dijaedadula.com/book">Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class="dd-refs">
+<li><a href="https://mitsloanedtech.mit.edu/2025/02/26/new-ai-tool-alert-course-bot-beta-in-canvas/" target="_blank" rel="noopener">New AI tool alert: Course Bot (Beta) in Canvas</a>, MIT Sloan Teaching and Learning Technologies, February 26, 2025.</li>
+<li><a href="https://mitsloanedtech.mit.edu/support/how-to-use-the-canvas-course-bot-as-a-student" target="_blank" rel="noopener">How to use the Canvas Course Bot as a student</a>, MIT Sloan Teaching and Learning Technologies.</li>
+<li><a href="https://developers.facebook.com/documentation/business-messaging/messenger-platform/policy" target="_blank" rel="noopener">Messenger Platform and IG Messaging API policy</a>, Meta for Developers.</li>
+<li><a href="https://zapier.com/apps/chatbot/integrations/teachable" target="_blank" rel="noopener">ChatBot and Teachable integrations</a>, Zapier.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class="dd-more">
+<li><a href="https://www.dijaedadula.com/automation-for-coaches-consultants">Automation for Coaches and Consultants: From Inquiry to Booked Call</a></li>
+<li><a href="https://www.dijaedadula.com/price-ai-automation-services">How to Package and Price AI Automation Services</a></li>
+<li><a href="https://www.dijaedadula.com/automate-lead-follow-up">How to Automate Lead Follow-Up With AI (Without Sounding Like a Robot)</a></li>
+<li><a href="https://www.dijaedadula.com/blog">See all posts on the blog</a></li>
+</ul>
+</div>
