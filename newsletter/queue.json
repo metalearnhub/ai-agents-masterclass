@@ -365,6 +365,15 @@
     "chatbot-roi-metrics",
     "ai-agent-instructions-template"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "broadcastId": "nlb-5",
+   "slugs": [
+    "ai-automation-clinics-med-spas",
+    "facebook-messenger-missed-messages",
+    "ai-chatbot-cost"
+   ]
   }
  ],
  "fb": [
