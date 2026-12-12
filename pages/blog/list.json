@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "ai-search-local-listings",
+   "title": "Be Where AI Looks: Google Business Profile, Bing Places, Reviews and Directories",
+   "blurb": "Where AI assistants look for local businesses, what each platform confirms, one fact sheet and a monthly AI check."
+  },
+  {
    "slug": "course-creator-enrollment-chatbot",
    "title": "AI Automation for Online Schools and Course Creators: Answer Enrollment Questions Instantly",
    "blurb": "What an enrollment chatbot should answer, what it should hand to a person, and the five numbers that show it is working."
