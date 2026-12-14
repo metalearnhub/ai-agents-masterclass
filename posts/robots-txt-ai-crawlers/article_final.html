@@ -1,0 +1,224 @@
+<div class='dd-article dd-b'>
+<figure class='dd-fig'><div class='dd-shot' style='aspect-ratio:16/9'><img src='https://statics.pancake.vn/web-media-264/6b/6c/77/4f/212ea5c11bd037c4b68f58f0b041ec21a51a79a43a32c00d043d9120-w:1536-h:864-l:36204-t:image/jpeg.jpg' alt='Dark isometric illustration of three crawler cubes on lanes heading toward a website block, one passing a green gate, beside a checked robots.txt sheet, no text' width='1536' height='864' loading='lazy'></div></figure>
+<div class='dd-brief'>
+<p class='dd-brief-title'>The 60-second brief</p>
+<ol>
+<li>Robots.txt for AI crawlers now means naming separate crawlers for separate jobs: one collects pages for model training, one builds the index their AI search answers from, and one fetches a page when a user asks about it. Each has its own name in robots.txt.</li>
+<li>Blocking the training crawler does not remove you from AI search. Blocking the search crawler does. OpenAI says sites that opt out of OAI-SearchBot will not be shown in ChatGPT search answers.</li>
+<li>llms.txt is a proposal, not a gate. It can't allow or block anything, and Google says you don't need it to appear in its generative AI features.</li>
+</ol>
+<p class='dd-decision'>Decision: allow every AI search crawler, decide on training crawlers as a business choice, and keep llms.txt optional.</p>
+</div>
+<div class='dd-tiles'>
+<div class='dd-tile'><b>3</b><span>jobs an AI crawler can do: train models, build an AI search index, fetch a page a user asked about</span></div>
+<div class='dd-tile'><b>~24 hours</b><span>for ChatGPT search to adjust after you change robots.txt (OpenAI crawler documentation)</span></div>
+<div class='dd-tile'><b>1-2 days</b><span>for Google to exclude content after you switch off its Search generative AI control (Search Console Help)</span></div>
+</div>
+<p>This brief is for business owners and marketers who want ChatGPT, Claude, Perplexity and Google's AI features to find and cite their site. It explains robots.txt for AI crawlers in plain terms: which crawler names matter, what blocking each one costs you, the file to copy, and where llms.txt actually fits. Every crawler fact below comes from the vendor's own documentation, linked in the references.</p>
+<nav class='dd-toc' aria-label='Table of contents'>
+<p class='dd-toc-title'>In this brief</p>
+<ol>
+<li><a href='#jobs'>Move 01: Sort AI crawlers by the job they do</a></li>
+<li><a href='#decide'>Move 02: Decide what to allow, one job at a time</a></li>
+<li><a href='#file'>Move 03: Write the robots.txt for AI crawlers</a></li>
+<li><a href='#llms'>Move 04: Treat llms.txt as a signpost, not a gate</a></li>
+<li><a href='#verify'>Move 05: Verify the file works</a></li>
+<li><a href='#faq'>FAQ</a></li>
+</ol>
+</nav>
+<p class='dd-kicker'>Move 01 · Diagnose</p>
+<h2 id='jobs'>Sort AI crawlers by the job they do</h2>
+<div class='dd-move'>
+<div><span class='dd-lab'>What</span><p>Group each crawler name under training, search or user fetch.</p></div>
+<div><span class='dd-lab'>Why it matters</span><p>Old “block all AI” lists often block the bots that would have cited you.</p></div>
+<div><span class='dd-lab'>Do this</span><p>Read your current robots.txt against the map below.</p></div>
+</div>
+<p>The big mistake in older robots.txt files is treating “AI” as one thing. Each vendor now separates the jobs, and each job has its own user-agent token you can name in robots.txt.</p>
+<figure class='dd-fig'>
+<svg class='dk' viewBox='0 0 640 330' role='img' aria-labelledby='rb1t rb1d' xmlns='http://www.w3.org/2000/svg'>
+<title id='rb1t'>AI crawler map: which crawler name does which job</title>
+<desc id='rb1d'>A table with three columns: model training, AI search index, and user-triggered fetch. OpenAI: GPTBot, OAI-SearchBot, ChatGPT-User. Anthropic: ClaudeBot, Claude-SearchBot, Claude-User. Perplexity: no training crawler, PerplexityBot, Perplexity-User. Google: the Google-Extended token for training and grounding outside Search, while AI Overviews and AI Mode are controlled in Search Console; Google user fetchers are not listed. The AI search column is highlighted green.</desc>
+<defs><linearGradient id='rb1g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1f2224'/><stop offset='1' stop-color='#0a0b0c'/></linearGradient></defs>
+<rect x='0' y='0' width='640' height='330' rx='14' fill='url(#rb1g)'/>
+<text x='24' y='32' class='svg-ax'>EXHIBIT · AI CRAWLERS BY JOB</text>
+<rect x='264' y='48' width='180' height='262' rx='8' fill='#10302a' stroke='#3fbfa6' stroke-width='1.5'/>
+<text x='24' y='70' class='svg-ax'>VENDOR</text><text x='128' y='70' class='svg-ax'>TRAINING</text><text x='280' y='70' class='svg-ax'>AI SEARCH INDEX</text><text x='460' y='70' class='svg-ax'>USER FETCH</text>
+<g stroke='#2e3a42' stroke-width='1'><line x1='24' y1='82' x2='616' y2='82'/><line x1='24' y1='138' x2='616' y2='138'/><line x1='24' y1='194' x2='616' y2='194'/><line x1='24' y1='250' x2='616' y2='250'/></g>
+<text x='24' y='115' class='svg-num'>OpenAI</text><text x='128' y='115' class='svg-s'>GPTBot</text><text x='280' y='115' class='svg-num' style='fill:#4fd1b5'>OAI-SearchBot</text><text x='460' y='115' class='svg-s'>ChatGPT-User</text>
+<text x='24' y='171' class='svg-num'>Anthropic</text><text x='128' y='171' class='svg-s'>ClaudeBot</text><text x='280' y='171' class='svg-num' style='fill:#4fd1b5'>Claude-SearchBot</text><text x='460' y='171' class='svg-s'>Claude-User</text>
+<text x='24' y='227' class='svg-num'>Perplexity</text><text x='128' y='227' class='svg-s'>none (no</text><text x='128' y='243' class='svg-s'>training crawl)</text><text x='280' y='227' class='svg-num' style='fill:#4fd1b5'>PerplexityBot</text><text x='460' y='227' class='svg-s'>Perplexity-User</text>
+<text x='24' y='283' class='svg-num'>Google</text><text x='128' y='283' class='svg-s'>Google-Extended</text><text x='280' y='277' class='svg-num' style='fill:#4fd1b5'>Search Console</text><text x='280' y='295' class='svg-s'>AI control setting</text><text x='460' y='283' class='svg-s'>not listed here</text>
+</svg>
+<figcaption><b>Exhibit 1.</b> The green column is the one that decides whether AI search can cite you. Training and user fetch are separate switches.</figcaption>
+</figure>
+<p>What each vendor says about each job:</p>
+<ul>
+<li><b>OpenAI.</b> GPTBot is for training: disallowing it indicates your content should not be used to train OpenAI's foundation models. OAI-SearchBot surfaces sites in ChatGPT search. ChatGPT-User visits pages when a user asks, and OpenAI says that because those visits are initiated by a user, robots.txt rules may not apply. For reference, check the documentation <a href='https://developers.openai.com/api/docs/bots' target='_blank' rel='noopener'>here</a>.</li>
+<li><b>Anthropic.</b> ClaudeBot collects content that may be used for training; restricting it signals that your future content should be excluded from training datasets. Claude-SearchBot indexes content for Claude's search results, and Claude-User fetches pages when someone asks Claude a question. Anthropic says disabling either of the last two may reduce your visibility. For reference, check the documentation <a href='https://support.claude.com/en/articles/8896518-robots-txt-controls' target='_blank' rel='noopener'>here</a>.</li>
+<li><b>Perplexity.</b> PerplexityBot surfaces and links sites in Perplexity's search results and, per Perplexity, is not used to crawl content for AI foundation models. Perplexity-User fetches a page when a user asks, and because a user requested it, it generally ignores robots.txt. For reference, check the documentation <a href='https://docs.perplexity.ai/docs/resources/perplexity-crawlers' target='_blank' rel='noopener'>here</a>.</li>
+<li><b>Google.</b> Google-Extended is a robots.txt token, not a separate crawler. It controls whether content Google crawls is used to train its generative AI models and for grounding outside Search. Google says it doesn't affect inclusion in Google Search and isn't a ranking signal. For reference, check the documentation <a href='https://developers.google.com/crawling/docs/google-extended' target='_blank' rel='noopener'>here</a>.</li>
+</ul>
+<p class='dd-kicker'>Move 02 · Decide</p>
+<h2 id='decide'>Decide what to allow, one job at a time</h2>
+<div class='dd-move'>
+<div><span class='dd-lab'>What</span><p>Make three separate decisions instead of one “AI yes or no”.</p></div>
+<div><span class='dd-lab'>Why it matters</span><p>Each switch has a different cost. Only some of them cost you visibility.</p></div>
+<div><span class='dd-lab'>Do this</span><p>Use the table to pick a setting for each row.</p></div>
+</div>
+<div class='dd-table-wrap'><table>
+<thead><tr><th>Job</th><th>Where you control it</th><th>If you block it</th><th>Default for a business that wants to be found</th></tr></thead>
+<tbody>
+<tr><td>AI search index</td><td>robots.txt: OAI-SearchBot, Claude-SearchBot, PerplexityBot</td><td>You drop out of that assistant's search answers</td><td><b>Allow</b></td></tr>
+<tr><td>Google AI Overviews and AI Mode</td><td>Search Console: Settings &gt; Search generative AI</td><td>No traffic or impressions from those features; regular Search stays</td><td><b>Include</b> (the default)</td></tr>
+<tr><td>Model training</td><td>robots.txt: GPTBot, ClaudeBot, Google-Extended</td><td>Your future content is excluded from that vendor's training</td><td>Your call, see below</td></tr>
+<tr><td>User-triggered fetch</td><td>robots.txt: ChatGPT-User, Claude-User, Perplexity-User</td><td>Fewer live answers about your page; OpenAI and Perplexity say these may not follow robots.txt</td><td><b>Allow</b></td></tr>
+</tbody>
+</table></div>
+<p>Google's row changed this year. Its Search generative AI control in Search Console decides whether your content appears in and helps ground AI Overviews, AI Mode and generative AI features in Google Discover. Google says the control doesn't affect AI training (that is Google-Extended's job) and isn't used as a ranking or inclusion signal for other parts of Search. For reference, check the documentation <a href='https://support.google.com/webmasters/answer/16908024' target='_blank' rel='noopener'>here</a>.</p>
+<p>The training row is the only real judgment call. Allowing training costs you nothing in search visibility today, and it is one more way your expertise may shape what models know about your field. Blocking it is a reasonable choice if your content is your product, for example paid courses or original research. Decide it once, write the reason down, and move on.</p>
+<p class='dd-kicker'>Move 03 · Build</p>
+<h2 id='file'>Write the robots.txt for AI crawlers</h2>
+<div class='dd-move'>
+<div><span class='dd-lab'>What</span><p>One plain-text file at the root of each domain and subdomain.</p></div>
+<div><span class='dd-lab'>Why it matters</span><p>Crawlers read the group that names them, so naming them removes doubt.</p></div>
+<div><span class='dd-lab'>Do this</span><p>Copy the file, set the training lines, add your sitemap.</p></div>
+</div>
+<p>This version allows every AI search and user-fetch crawler by name and leaves training allowed. To opt out of training, change the three <code>Allow: /</code> lines under the training heading to <code>Disallow: /</code>.</p>
+<div class='dd-code'><button class='dd-copy' type='button'>Copy</button><pre><code># robots.txt for www.example.com
+
+# Search engines and everything not named below
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# AI search indexes: allow, so AI search can cite you
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+
+# User-triggered fetches: allow
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+
+# Model training: your decision (change Allow to Disallow to opt out)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre></div>
+<p>Three details people miss:</p>
+<ul>
+<li><b>Named groups replace the general group.</b> Under the robots.txt standard (RFC 9309), a crawler that finds a group with its own name follows that group, not the <code>User-agent: *</code> rules. Anthropic states the same for ClaudeBot. So repeat any private paths, like <code>/admin/</code>, in every named group.</li>
+<li><b>Every subdomain needs its own file.</b> Anthropic says to add the rule for every subdomain you want covered. If your newsletter or booking pages live on another subdomain, check that file too.</li>
+<li><b>Don't block by IP address instead.</b> Anthropic warns that blocking its crawler IPs may not work reliably, because it stops the crawler from reading your robots.txt at all.</li>
+</ul>
+<p>Being crawlable is only the entry ticket. What gets you recommended once the crawler arrives is covered in <a href='https://www.dijaedadula.com/how-ai-assistants-recommend-businesses'>How AI Assistants Decide Which Businesses to Recommend</a>.</p>
+<p class='dd-kicker'>Move 04 · Position</p>
+<h2 id='llms'>Treat llms.txt as a signpost, not a gate</h2>
+<div class='dd-move'>
+<div><span class='dd-lab'>What</span><p>A markdown file that lists your most useful pages for AI tools.</p></div>
+<div><span class='dd-lab'>Why it matters</span><p>It is often sold as “robots.txt for AI”. It isn't, and it blocks nothing.</p></div>
+<div><span class='dd-lab'>Do this</span><p>Add one only after robots.txt is right, and keep it short.</p></div>
+</div>
+<p>llms.txt was proposed by Jeremy Howard in September 2024. The proposal, now at version 2.1, describes a markdown file that gives AI tools a clean, curated list of a site's key pages. It is used most heavily for software documentation, where coding agents follow it to find API references. For reference, check the proposal <a href='https://llmstxt.org/' target='_blank' rel='noopener'>here</a>.</p>
+<p>Google's position is direct. Its guide to generative AI features says you don't need to create new machine-readable files, AI text files, markup or Markdown to appear in generative AI search, and names llms.txt as one of them. For reference, check the documentation <a href='https://developers.google.com/search/docs/fundamentals/ai-optimization-guide' target='_blank' rel='noopener'>here</a>.</p>
+<figure class='dd-fig'>
+<svg class='dk' viewBox='0 0 640 250' role='img' aria-labelledby='rb2t rb2d' xmlns='http://www.w3.org/2000/svg'>
+<title id='rb2t'>What each file or setting can do</title>
+<desc id='rb2d'>A scorecard with three rows. robots.txt: can allow or block named crawlers, a request that well-behaved crawlers follow. Search Console generative AI control: includes or excludes a site from Google AI Overviews and AI Mode. llms.txt: lists recommended pages, cannot allow or block anything, and Google says it is not needed.</desc>
+<defs><linearGradient id='rb2g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1f2224'/><stop offset='1' stop-color='#0a0b0c'/></linearGradient></defs>
+<rect x='0' y='0' width='640' height='250' rx='14' fill='url(#rb2g)'/>
+<text x='24' y='32' class='svg-ax'>EXHIBIT · GATE OR SIGNPOST</text>
+<text x='24' y='62' class='svg-ax'>FILE OR SETTING</text><text x='250' y='62' class='svg-ax'>CAN IT BLOCK?</text><text x='400' y='62' class='svg-ax'>WHAT IT DOES</text>
+<g stroke='#2e3a42' stroke-width='1'><line x1='24' y1='74' x2='616' y2='74'/><line x1='24' y1='134' x2='616' y2='134'/><line x1='24' y1='194' x2='616' y2='194'/></g>
+<text x='24' y='109' class='svg-num'>robots.txt</text><rect x='250' y='90' width='110' height='28' rx='5' fill='#3fbfa6'/><text x='262' y='109' class='svg-s' style='fill:#0a0b0c'>Yes, by name</text><text x='400' y='101' class='svg-s'>Allows or blocks each</text><text x='400' y='119' class='svg-s'>named crawler</text>
+<text x='24' y='161' class='svg-num'>Search Console</text><text x='24' y='179' class='svg-s'>AI control</text><rect x='250' y='150' width='110' height='28' rx='5' fill='#3fbfa6'/><text x='262' y='169' class='svg-s' style='fill:#0a0b0c'>Google AI only</text><text x='400' y='161' class='svg-s'>In or out of AI Overviews</text><text x='400' y='179' class='svg-s'>and AI Mode</text>
+<text x='24' y='229' class='svg-num'>llms.txt</text><rect x='250' y='210' width='110' height='28' rx='5' fill='#5f666b'/><text x='262' y='229' class='svg-s' style='fill:#ffffff'>No</text><text x='400' y='221' class='svg-s'>Lists pages you recommend;</text><text x='400' y='239' class='svg-s'>Google says not needed</text>
+</svg>
+<figcaption><b>Exhibit 2.</b> robots.txt and Search Console are gates. llms.txt is a signpost that some tools may read and none must follow.</figcaption>
+</figure>
+<p>If you want one anyway, keep it to an H1 with your name, a one-line summary, and links to the pages you most want quoted:</p>
+<div class='dd-code'><button class='dd-copy' type='button'>Copy</button><pre><code># Example Clinic
+&gt; Family dental clinic in Bacoor, Cavite. Cleanings, braces and
+&gt; emergency care. Open Monday to Saturday.
+
+## Key pages
+- [Services and prices](https://www.example.com/services): what we treat and what it costs
+- [Book an appointment](https://www.example.com/book): online booking
+- [FAQ](https://www.example.com/faq): insurance, payment and first-visit questions
+
+## More
+- [Blog](https://www.example.com/blog): dental care guides</code></pre></div>
+<p>Spend more time on the pages it points to than on the file itself. How to write those pages so an assistant can quote them is in <a href='https://www.dijaedadula.com/write-content-for-ai-search'>How to Write Content for AI Search That Gets Quoted</a>.</p>
+<p class='dd-kicker'>Move 05 · Measure</p>
+<h2 id='verify'>Verify the file works</h2>
+<div class='dd-move'>
+<div><span class='dd-lab'>What</span><p>Check the live file, your host's bot settings and your logs.</p></div>
+<div><span class='dd-lab'>Why it matters</span><p>A firewall or a hosting default can block a crawler your robots.txt allows.</p></div>
+<div><span class='dd-lab'>Do this</span><p>Run the four checks below after every change.</p></div>
+</div>
+<ul>
+<li><b>Open the live file.</b> Visit <code>yourdomain.com/robots.txt</code> in a private window and confirm it is the version you wrote, on every subdomain.</li>
+<li><b>Check your host and CDN.</b> Google says content must be crawlable to appear in its generative AI features, and a firewall or bot-protection setting at your host or CDN can block an AI crawler before robots.txt is ever read. For reference, check the documentation <a href='https://developers.google.com/search/docs/appearance/ai-features' target='_blank' rel='noopener'>here</a>.</li>
+<li><b>Read your server logs.</b> Look for the user-agent names above. OpenAI, Anthropic and Perplexity publish their crawler IP ranges, so you can confirm a visit is genuine.</li>
+<li><b>Allow time.</b> OpenAI says ChatGPT search can take about 24 hours to adjust after a robots.txt change, and Perplexity says changes can take up to 24 hours. Google says excluding content through the Search Console control takes 1-2 days, sometimes longer.</li>
+</ul>
+<p>Once crawlers can reach you, structured data helps them read you correctly. That is covered in <a href='https://www.dijaedadula.com/schema-markup-ai-search'>Schema Markup for AI Search: LocalBusiness, FAQ, Product and Article Explained</a>.</p>
+<div class='dd-bottom'><span class='dd-note-label'>Dijae's rule</span><p>Decide training as a business choice. Never block the crawlers that put you in AI answers by accident. And never mistake a signpost for a gate.</p></div>
+<div class='dd-table-wrap'><table class='dd-check'>
+<thead><tr><th></th><th>AI crawler decision checklist</th></tr></thead>
+<tbody>
+<tr><td></td><td>Current robots.txt read line by line; any “block all AI” list removed or rewritten</td></tr>
+<tr><td></td><td>OAI-SearchBot, Claude-SearchBot and PerplexityBot allowed by name</td></tr>
+<tr><td></td><td>Training decision (GPTBot, ClaudeBot, Google-Extended) made and the reason written down</td></tr>
+<tr><td></td><td>Private paths repeated in every named group</td></tr>
+<tr><td></td><td>Every domain and subdomain has its own checked file with a Sitemap line</td></tr>
+<tr><td></td><td>Search Console generative AI control checked and set on purpose</td></tr>
+<tr><td></td><td>Host or CDN bot settings checked against the robots.txt policy</td></tr>
+<tr><td></td><td>Server logs show AI search crawlers reaching public pages</td></tr>
+</tbody>
+</table></div>
+<p><b>Success metric:</b> within a week of the change, your logs show visits from each AI search crawler you allowed to your public pages, and none to the paths you blocked.</p>
+<p>An honest limitation: robots.txt is a request, not a lock. Well-behaved crawlers follow it, but OpenAI and Perplexity both say their user-triggered fetchers may not, and a training opt-out covers future collection, not what was gathered before. Allowing every AI search crawler also guarantees nothing. It only makes you eligible. Whether an assistant cites you still depends on what your pages say and what others say about you.</p>
+<h2 id='faq'>Frequently asked questions</h2>
+<h3>Should I block GPTBot?</h3>
+<p>Only if you don't want your content used for OpenAI's model training. Blocking GPTBot does not remove you from ChatGPT search. That is controlled by OAI-SearchBot, which you should allow if you want ChatGPT search to show your site.</p>
+<h3>Does blocking AI training crawlers hurt my Google rankings?</h3>
+<p>No. Google says the Google-Extended token doesn't affect inclusion in Google Search and isn't used as a ranking signal.</p>
+<h3>How do I stop my site from appearing in Google AI Overviews?</h3>
+<p>Use the Search generative AI control in Search Console, under Settings. Google says excluded sites get no traffic or impressions from those features but stay in regular Search. robots.txt is not the switch for this.</p>
+<h3>Do I need an llms.txt file?</h3>
+<p>Not for Google, which says it isn't needed for its generative AI features. llms.txt is a proposal mainly used for software documentation. Add one only if it is quick, and fix robots.txt first.</p>
+<h3>What is the difference between robots.txt and llms.txt?</h3>
+<p>robots.txt tells named crawlers which paths they may or may not crawl. llms.txt is a markdown list of pages you recommend to AI tools. It cannot allow or block anything.</p>
+<div class='dd-cta'>
+<p class='dd-cta-title'>Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href='https://grow.dijaedadula.com/newsletter'>Subscribe</a>. Want your site, listings and content checked for AI search in one session? <a href='https://www.dijaedadula.com/book'>Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class='dd-refs'>
+<li><a href='https://developers.openai.com/api/docs/bots' target='_blank' rel='noopener'>Overview of OpenAI Crawlers</a>, OpenAI developer documentation.</li>
+<li><a href='https://support.claude.com/en/articles/8896518-robots-txt-controls' target='_blank' rel='noopener'>Does Anthropic crawl data from the web, and how can site owners block the crawler?</a>, Claude Help Center.</li>
+<li><a href='https://docs.perplexity.ai/docs/resources/perplexity-crawlers' target='_blank' rel='noopener'>Perplexity Crawlers</a>, Perplexity documentation.</li>
+<li><a href='https://developers.google.com/crawling/docs/google-extended' target='_blank' rel='noopener'>Overview of the Google-Extended token</a>, Google Crawling Infrastructure, last updated November 24, 2026.</li>
+<li><a href='https://support.google.com/webmasters/answer/16908024' target='_blank' rel='noopener'>Search generative AI control</a>, Search Console Help.</li>
+<li><a href='https://developers.google.com/search/docs/fundamentals/ai-optimization-guide' target='_blank' rel='noopener'>Optimizing your website for generative AI features on Google Search</a>, Google Search Central.</li>
+<li><a href='https://developers.google.com/search/docs/appearance/ai-features' target='_blank' rel='noopener'>AI features and your website</a>, Google Search Central.</li>
+<li><a href='https://www.rfc-editor.org/rfc/rfc9309' target='_blank' rel='noopener'>RFC 9309: Robots Exclusion Protocol</a>, IETF, September 2022.</li>
+<li><a href='https://llmstxt.org/' target='_blank' rel='noopener'>The /llms.txt file</a>, Jeremy Howard, first published September 3, 2024.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class='dd-more'>
+<li><a href='https://www.dijaedadula.com/geo-vs-seo'>GEO vs SEO: What Changes When Customers Ask AI Instead of Google</a></li>
+<li><a href='https://www.dijaedadula.com/ai-search-local-listings'>Be Where AI Looks: Google Business Profile, Bing Places, Reviews and Directories</a></li>
+<li><a href='https://www.dijaedadula.com/how-ai-assistants-recommend-businesses'>How AI Assistants Decide Which Businesses to Recommend</a></li>
+<li><a href='https://www.dijaedadula.com/blog'>See all posts on the blog</a></li>
+</ul>
+</div>

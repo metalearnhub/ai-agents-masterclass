@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "robots-txt-ai-crawlers",
+   "title": "Robots.txt, llms.txt and AI Crawlers: What to Allow So AI Can Find You",
+   "blurb": "Which AI crawlers to allow so ChatGPT, Claude, Perplexity and Google can find you, and what llms.txt really does."
+  },
+  {
    "slug": "re-engage-cold-leads",
    "title": "Win Back Leads Who Stopped Replying: A Re-Engagement Playbook",
    "blurb": "A four-touch, channel-safe sequence to win back silent leads on email, Messenger and WhatsApp, with stop rules."
