@@ -176,5 +176,3 @@ The Webcake connector no longer auto-selects the organization. Pass `organizatio
 The content bank moved into the CRM: repo metalearnhub/dijae-cv-landing, folder `crm/content-bank/` (local `/home/claude/cvl/crm/content-bank/`), live at https://crm.dijaedadula.com/crm/content-bank/app. Old `/assets/content-bank/*` links redirect there. Write posts.json, images and posters ONLY under `crm/content-bank/`; never recreate `assets/content-bank/`. Image URLs: `https://crm.dijaedadula.com/crm/content-bank/<file>`.
 The content bank now has a Blog tab (the content calendar). After every checklist change (publish or new rows) run `python3 tools/calendar_bank.py` and commit+push cvl.
 
-## Pending (Dec 23 catch-up)
-- /blog list page not yet patched with the Dec 23 catch-up posts. The next run's blog_list.py output (blog_patch.json) contains every post in pages/blog/list.json, so applying it brings /blog fully up to date. /home and /sitemap were updated through sops-first-ai-ready-processes; later catch-up posts (from google-ai-overviews-local-business on) still need adding to /home and /sitemap.
