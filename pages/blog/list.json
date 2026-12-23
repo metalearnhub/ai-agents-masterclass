@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "expert-data-economy",
+   "title": "The Expert Data Economy: Where Domain Professionals Fit in the AI Supply Chain",
+   "blurb": "Who buys expert judgment for AI, who supplies it, where professionals fit, and how to read the market figures."
+  },
+  {
    "slug": "chat-lead-magnets",
    "title": "Chat Lead Magnets: Quizzes, Calculators and Checklists That Capture Leads",
    "blurb": "Pick a quiz, calculator or checklist, ask three to five questions, show the result first, then offer the next step."
