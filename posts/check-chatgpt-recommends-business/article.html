@@ -1,0 +1,142 @@
+<div class="dd-article dd-c">
+<!--COVER-->
+<div class="dd-scene"><span class="dd-note-label">Picture this · illustrative</span>
+<p>Imagine the owner of a dental clinic who hears from a new patient: "ChatGPT told me to try you." She opens ChatGPT, types "best dental clinic near me," and her clinic isn't in the answer. She asks again and it appears, third on the list. A week later it's gone. Is the clinic visible or not? Both answers were real. The problem is the way she checked, not the clinic.</p>
+</div>
+<p class="dd-plain">To check whether ChatGPT recommends your business, <mark>ask the same fixed set of customer questions many times each month and count how often your business appears.</mark> One answer tells you almost nothing. A share of many answers does.</p>
+<div class="dd-words"><span><b>Prompt set</b> a fixed list of questions your customers would really ask, reused every month</span><span><b>Run</b> one answer to one prompt</span><span><b>Mention rate</b> the share of runs in which your business appears</span><span><b>Citation</b> a link to your website or listing inside the answer</span><span><b>ChatGPT visit</b> a visit to your site that came from a link in a ChatGPT answer</span></div>
+<p>This guide covers why a single check misleads, how to write a prompt set, what to count, how to run it each month in about an hour, and how to read the results next to your own traffic. It follows <a href="https://www.dijaedadula.com/how-ai-assistants-recommend-businesses">How AI Assistants Decide Which Businesses to Recommend</a>, which covers what makes a business recommendable in the first place.</p>
+
+<h2 id="why">Why does ChatGPT give a different answer every time you ask?</h2>
+<p class="dd-short"><b>Short answer:</b> AI assistants generate each answer fresh, so lists of recommended brands change from one run to the next, even for the same question.</p>
+<p>In January 2026, <a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">SparkToro and Gumshoe.ai</a> published a study in which about 600 volunteers ran 12 prompts through ChatGPT, Claude and Google's AI Overviews and AI Mode, producing 2,961 answers. For ChatGPT and Google's AI, there was less than a 1 in 100 chance that two answers to the same prompt would list the same brands. The same list in the same order came up about once in 1,000 runs.</p>
+<p>The same study found something useful too. When the underlying need stayed the same, the tools kept returning a similar set of brands, even when people phrased the question very differently. So the order is close to noise, but whether a business shows up at all, over many runs, carries a signal. The authors call that visibility percentage "a reasonable metric."</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 300" role="img" aria-labelledby="cr1t cr1d" xmlns="http://www.w3.org/2000/svg">
+<title id="cr1t">One check versus twenty runs of the same question</title>
+<desc id="cr1d">Left: a single answer shows a business in position three, labelled "one check: looks like rank 3". Right: a grid of twenty small answer cards, eleven highlighted green where the business appears and nine grey where it does not, labelled "twenty runs: mentioned in 11 of 20, a 55 percent mention rate". Illustrative numbers.</desc>
+<defs><linearGradient id="crg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="300" rx="14" fill="url(#crg1)"/>
+<text x="24" y="34" class="svg-k">SKETCH · ONE CHECK VS TWENTY RUNS</text>
+<rect x="40" y="60" width="170" height="170" rx="12" fill="#2a2e31"/>
+<rect x="58" y="80" width="134" height="22" rx="6" fill="#5f666b"/><rect x="58" y="112" width="134" height="22" rx="6" fill="#5f666b"/><rect x="58" y="144" width="134" height="22" rx="6" fill="#3fbfa6"/><rect x="58" y="176" width="134" height="22" rx="6" fill="#5f666b"/>
+<text x="125" y="160" class="svg-w" text-anchor="middle" style="font-size:12px">Your business</text>
+<text x="125" y="256" class="svg-t" text-anchor="middle">One check</text><text x="125" y="276" class="svg-s" text-anchor="middle">looks like rank 3</text>
+<g transform="translate(270 60)">
+<g fill="#3fbfa6"><rect x="0" y="0" width="56" height="34" rx="6"/><rect x="66" y="0" width="56" height="34" rx="6"/><rect x="198" y="0" width="56" height="34" rx="6"/><rect x="132" y="44" width="56" height="34" rx="6"/><rect x="264" y="44" width="56" height="34" rx="6"/><rect x="0" y="88" width="56" height="34" rx="6"/><rect x="66" y="88" width="56" height="34" rx="6"/><rect x="198" y="88" width="56" height="34" rx="6"/><rect x="66" y="132" width="56" height="34" rx="6"/><rect x="132" y="132" width="56" height="34" rx="6"/><rect x="264" y="132" width="56" height="34" rx="6"/></g>
+<g fill="#3a3f43"><rect x="132" y="0" width="56" height="34" rx="6"/><rect x="264" y="0" width="56" height="34" rx="6"/><rect x="0" y="44" width="56" height="34" rx="6"/><rect x="66" y="44" width="56" height="34" rx="6"/><rect x="198" y="44" width="56" height="34" rx="6"/><rect x="132" y="88" width="56" height="34" rx="6"/><rect x="264" y="88" width="56" height="34" rx="6"/><rect x="0" y="132" width="56" height="34" rx="6"/><rect x="198" y="132" width="56" height="34" rx="6"/></g>
+</g>
+<text x="430" y="256" class="svg-t" text-anchor="middle">Twenty runs</text><text x="430" y="276" class="svg-s" text-anchor="middle">mentioned in 11 of 20: a 55% mention rate (illustrative)</text>
+</svg>
+<figcaption><b>Sketch N.</b> A single check gives you a position that may never repeat. Twenty runs give you a rate you can compare month to month.</figcaption>
+</figure>
+
+<h2 id="prompts">Which questions should you test?</h2>
+<p class="dd-short"><b>Short answer:</b> 10 to 20 questions your customers would really type, written down once and reused every month without edits.</p>
+<p>Build the list from what customers already ask you, not from keywords you wish you ranked for. Cover four kinds of question:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Kind</th><th>Example (illustrative, for a dental clinic)</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Category + place</td><td>"Best dental clinic in Bacoor for braces"</td><td>Are you in the shortlist at all?</td></tr>
+<tr><td>Problem first</td><td>"My tooth hurts when I drink something cold, where should I go?"</td><td>Do you appear before the customer knows what to search for?</td></tr>
+<tr><td>Comparison</td><td>"Clinic A or Clinic B for teeth whitening?"</td><td>How the assistant describes you next to a competitor</td></tr>
+<tr><td>Brand check</td><td>"What are the opening hours and prices at [your business]?"</td><td>Are the facts about you correct?</td></tr>
+</tbody>
+</table></div>
+<p>Write each question the way a customer would, including the place name and the problem in their own words. Keep the list in a spreadsheet tab called "Prompt set" with a date. If you change a prompt, give it a new row, so last month's numbers stay comparable.</p>
+<div class="dd-myth">
+<div class="dd-m"><span class="dd-lab">Myth</span><p>"If I'm first in ChatGPT today, I've won."</p></div>
+<div class="dd-r"><span class="dd-lab">Reality</span><p>Position in a single answer rarely repeats. What you can track is how often you appear across many runs of the same questions.</p></div>
+</div>
+
+<h2 id="count">What should you count in each answer?</h2>
+<p class="dd-short"><b>Short answer:</b> four things per run. Mentioned or not, linked or not, facts right or wrong, and which competitors appeared.</p>
+<p>Run each prompt several times in a fresh, logged-out or temporary chat so earlier conversations and memory don't shape the answer. Then log one row per run:</p>
+<ul>
+<li><b>Mentioned:</b> yes or no. This feeds your mention rate.</li>
+<li><b>Cited:</b> did the answer link to your website, Google Business Profile or another listing of yours?</li>
+<li><b>Accurate:</b> are your hours, prices, location and services described correctly? Note any error word for word.</li>
+<li><b>Competitors:</b> which other businesses appeared. Over a few months this shows who the assistant treats as your peers.</li>
+</ul>
+<p>Leave ranking position out of the scorecard. The SparkToro data shows it moves too much to mean anything. Accuracy deserves the most attention: in a <a href="https://www.squarespace.com/blog/ai-search-for-business-owners" target="_blank" rel="noopener">Squarespace survey</a> of 1,041 business owners published in July 2026, over two-thirds had not yet looked at how their business shows up in AI answers, and among those who had checked, 40% said they had already found incorrect information about their business through AI search.</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 290" role="img" aria-labelledby="cr2t cr2d" xmlns="http://www.w3.org/2000/svg">
+<title id="cr2t">Monthly AI visibility scorecard</title>
+<desc id="cr2d">A scorecard with four rows. Mention rate: share of runs that name you, the headline number. Citation rate: share of runs that link to you. Accuracy: errors found and fixed. Competitors: who appears with you. A note says ranking position is left out on purpose.</desc>
+<defs><linearGradient id="crg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="290" rx="14" fill="url(#crg2)"/>
+<text x="24" y="34" class="svg-k">SKETCH · THE MONTHLY SCORECARD</text>
+<rect x="24" y="52" width="592" height="46" rx="8" fill="#3fbfa6"/><text x="40" y="81" class="svg-w">Mention rate</text><text x="250" y="81" class="svg-w" style="font-size:13px;font-weight:600">runs that name you ÷ all runs · the headline number</text>
+<rect x="24" y="106" width="592" height="46" rx="8" fill="#2a2e31"/><text x="40" y="135" class="svg-t">Citation rate</text><text x="250" y="135" class="svg-s">runs that link to your site or listing ÷ all runs</text>
+<rect x="24" y="160" width="592" height="46" rx="8" fill="#2a2e31"/><text x="40" y="189" class="svg-t">Accuracy</text><text x="250" y="189" class="svg-s">wrong facts found, and whether each is fixed</text>
+<rect x="24" y="214" width="592" height="46" rx="8" fill="#2a2e31"/><text x="40" y="243" class="svg-t">Competitors</text><text x="250" y="243" class="svg-s">which businesses appear alongside you</text>
+<text x="24" y="280" class="svg-o">Left out on purpose: position in the list. It changes from run to run.</text>
+</svg>
+<figcaption><b>Sketch N.</b> Four numbers per month. The mention rate is the one to watch; accuracy is the one to fix first.</figcaption>
+</figure>
+
+<h2 id="routine">How do you turn this into a monthly routine?</h2>
+<p class="dd-short"><b>Short answer:</b> same prompts, same number of runs, same week each month, logged in one sheet. Then fix the errors you found.</p>
+<p>For a small business, a manual routine is enough to start. Imagine 12 prompts run 5 times each: 60 runs, roughly an hour with a timer. Use the same week each month and the same settings. If you track Google's AI answers too, keep them on a separate tab, because the tools behave differently.</p>
+<p>The study's authors suggest far more runs per prompt, 60 to 100, before treating a number as solid. A monthly hand check won't reach that, so read small changes with care. Paid AI visibility tools automate the repeat runs. If you buy one, ask how many times it runs each prompt and whether it reports a mention rate or a "rank." A rank is the warning sign.</p>
+<p>Then put the answers next to real visits. ChatGPT adds <code>utm_source=chatgpt.com</code> to the links it sends, so visits from its answers show up in Google Analytics under that source, as long as you don't block its search crawler, OAI-SearchBot. For reference, check the documentation <a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">here</a>. Crawler settings are covered in <a href="https://www.dijaedadula.com/robots-txt-ai-crawlers">Robots.txt, llms.txt and AI Crawlers</a>.</p>
+<p>Finally, add one question to your intake form or chatbot: "How did you hear about us?" with "ChatGPT or another AI assistant" as an option. Some people read an answer and then search your name, so the visit shows up as search or direct traffic. Asking is the only way to catch those.</p>
+<div class="dd-sticky"><span class="dd-note-label">Dijae's rule</span><p>Track how often you appear, never where you appear. A rate across many runs is a measurement. A single screenshot is an anecdote.</p></div>
+
+<h2 id="fix">What do you do when the answer is wrong or you're missing?</h2>
+<p class="dd-short"><b>Short answer:</b> fix the sources the assistant reads, not the assistant. Then measure again next month.</p>
+<ul>
+<li><b>Wrong facts:</b> correct them where they come from: your website, Google Business Profile, Bing Places, Facebook Page and directories. The steps are in <a href="https://www.dijaedadula.com/ai-search-local-listings">Be Where AI Looks</a>.</li>
+<li><b>Missing from category questions:</b> make sure a page on your site answers that exact question in plain words, with your location and services. See <a href="https://www.dijaedadula.com/write-content-for-ai-search">How to Write Content for AI Search That Gets Quoted</a>.</li>
+<li><b>Never linked:</b> check that OAI-SearchBot can reach your pages and that each service has its own clear page to link to.</li>
+</ul>
+<p>An honest limitation: no one outside OpenAI can see every answer ChatGPT gives. Your prompt set is a sample of what customers might ask, answers also vary with location, settings and memory, and a monthly hand check is a small sample. Treat the mention rate as a trend over several months, not a grade for one month.</p>
+
+<h2 id="try">What can you set up today?</h2>
+<ol class="dd-try">
+<li>Create a sheet with three tabs: "Prompt set", "Runs" and "Scorecard".</li>
+<li>Write 10 to 20 customer questions across the four kinds above, and date the list.</li>
+<li>Run each question 5 times in a temporary chat and log mentioned, cited, accurate and competitors for every run.</li>
+<li>Calculate this month's mention rate and citation rate, and list every wrong fact.</li>
+<li>Fix the wrong facts at their source this week.</li>
+<li>Add "ChatGPT or another AI assistant" to your "How did you hear about us?" question, and set a monthly reminder to repeat the runs.</li>
+</ol>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Acceptance check</th><th>Done when</th></tr></thead>
+<tbody>
+<tr><td>Prompt set</td><td>10 to 20 dated questions, unchanged from last month or changes logged as new rows</td></tr>
+<tr><td>Runs</td><td>Same number of runs per question as last month, all in temporary chats</td></tr>
+<tr><td>Scorecard</td><td>Mention rate, citation rate, errors and competitors filled in, no ranking column</td></tr>
+<tr><td>Traffic</td><td>Visits with source chatgpt.com reviewed for the same month</td></tr>
+<tr><td>Fixes</td><td>Every wrong fact has an owner and a fix date</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>How can I tell if ChatGPT recommends my business?</h3>
+<p>Ask it the questions your customers would ask, in a temporary chat, several times each, and count how often your business appears. One answer is not enough, because the list changes between runs.</p>
+<h3>Can I track my ranking in ChatGPT?</h3>
+<p>Not reliably. Research from SparkToro and Gumshoe.ai found the same list in the same order about once in 1,000 runs. Track your mention rate across many runs instead.</p>
+<h3>How do I see traffic from ChatGPT in Google Analytics?</h3>
+<p>ChatGPT adds utm_source=chatgpt.com to links in its answers, so those visits appear under that source. Your site must allow OAI-SearchBot for its pages to be shown and linked.</p>
+<h3>How often should I check?</h3>
+<p>Once a month is enough for most small businesses, using the same prompts and the same number of runs, so the months can be compared.</p>
+<div class="dd-cta">
+<p class="dd-cta-title">Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href="https://grow.dijaedadula.com/newsletter">Subscribe</a>. Want your business set up so AI assistants can find and describe it correctly? <a href="https://www.dijaedadula.com/book">Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class="dd-refs">
+<li><a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">New Research: AIs are highly inconsistent when recommending brands or products</a>, SparkToro, January 27, 2026.</li>
+<li><a href="https://searchengineland.com/ai-recommendation-lists-rarely-repeat-study-468076" target="_blank" rel="noopener">AI recommendation lists repeat less than 1% of the time: Study</a>, Search Engine Land.</li>
+<li><a href="https://www.squarespace.com/blog/ai-search-for-business-owners" target="_blank" rel="noopener">The New Front Door: AI Search for Business Owners</a>, Squarespace, July 7, 2026.</li>
+<li><a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">Publishers and Developers FAQ</a>, OpenAI Help Center.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class="dd-more">
+<li><a href="https://www.dijaedadula.com/how-ai-assistants-recommend-businesses">How AI Assistants Decide Which Businesses to Recommend</a></li>
+<li><a href="https://www.dijaedadula.com/ai-search-local-listings">Be Where AI Looks: Google Business Profile, Bing Places, Reviews and Directories</a></li>
+<li><a href="https://www.dijaedadula.com/geo-vs-seo">GEO vs SEO: What Changes When Customers Ask AI Instead of Google</a></li>
+<li><a href="https://www.dijaedadula.com/blog">See all posts on the blog</a></li>
+</ul>
+</div>
