@@ -177,4 +177,4 @@ The content bank moved into the CRM: repo metalearnhub/dijae-cv-landing, folder 
 The content bank now has a Blog tab (the content calendar). After every checklist change (publish or new rows) run `python3 tools/calendar_bank.py` and commit+push cvl.
 
 ## Pending (Dec 23 catch-up)
-- /blog list page not yet patched with the Dec 23 catch-up posts. The next run's blog_list.py output (blog_patch.json) contains every post in pages/blog/list.json, so applying it brings /blog fully up to date. /home and /sitemap were updated through sops-first-ai-ready-processes.
+- /blog list page not yet patched with the Dec 23 catch-up posts. The next run's blog_list.py output (blog_patch.json) contains every post in pages/blog/list.json, so applying it brings /blog fully up to date. /home and /sitemap were updated through sops-first-ai-ready-processes; later catch-up posts (from google-ai-overviews-local-business on) still need adding to /home and /sitemap.
