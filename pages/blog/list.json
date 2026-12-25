@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "ai-automation-audit",
+   "title": "The AI Automation Audit: Find the First Three Processes to Automate",
+   "blurb": "Log a week of repeating work, score each task on five factors, apply three safety gates and pick the first three processes to automate."
+  },
+  {
    "slug": "geo-plan-small-business",
    "title": "A 30-Day GEO Plan for Small Businesses: Get Ready for AI Search",
    "blurb": "A week-by-week GEO plan for small business owners: baseline, listings, answer pages, mentions and a scorecard, with a done-when checklist."
