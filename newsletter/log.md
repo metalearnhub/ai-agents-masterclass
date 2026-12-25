@@ -16,3 +16,4 @@
 - 2026-11-24: FB Chatbot Authority stop-bogus-cod-orders https://www.facebook.com/chatbotauthority/posts/1599840098825993 ; chatbot-sound-human https://www.facebook.com/chatbotauthority/posts/1599841325492537 ; IG held (signed out). Story email nlb-3 scheduled 20:00 Manila.
 - 2026-11-27 digest nlb-4 scheduled 10:00 Manila: price-ai-automation-services, chatbot-roi-metrics, ai-agent-instructions-template
 - 2026-12-11 digest nlb-5 scheduled 10:00 Manila: ai-automation-clinics-med-spas, facebook-messenger-missed-messages, ai-chatbot-cost (Dec 4 digest was missed while the run chain was down)
+- 2026-12-25 digest nlb-6 scheduled 10:00 Manila: stop-bogus-cod-orders, chatbot-sound-human, ai-chatbot-human-handoff (Dec 18 digest was missed during the pause)
