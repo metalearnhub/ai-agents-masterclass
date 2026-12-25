@@ -17,3 +17,4 @@
 - 2026-11-27 digest nlb-4 scheduled 10:00 Manila: price-ai-automation-services, chatbot-roi-metrics, ai-agent-instructions-template
 - 2026-12-11 digest nlb-5 scheduled 10:00 Manila: ai-automation-clinics-med-spas, facebook-messenger-missed-messages, ai-chatbot-cost (Dec 4 digest was missed while the run chain was down)
 - 2026-12-25 digest nlb-6 scheduled 10:00 Manila: stop-bogus-cod-orders, chatbot-sound-human, ai-chatbot-human-handoff (Dec 18 digest was missed during the pause)
+- 2026-12-25 nlb-6 status sent at 02:00:14Z (10:00 Manila): 3 sent, 0 failed
