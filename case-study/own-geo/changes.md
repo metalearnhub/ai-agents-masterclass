@@ -53,6 +53,6 @@ lead-response-time (372 impressions, position 64.8), ai-automation-philippines (
 
 ## 2026-12-26: /transparency hidden (business registration page)
 
-- At the owner's request (the agency asked that the registration seal be taken down after reports of privacy leaks), the /transparency page content was replaced with a "Page not available" notice, set to noindex, nofollow, and its schema and description removed.
+- At the owner's request, the /transparency page content was replaced with a "Page not available" notice, set to noindex, nofollow, and its schema and description removed.
 - Removed every link to it: footers on all pages, the /home footer, the /sitemap page entry, sitemap.xml, the post template. Retired tools/footer_link.py.
 - Requested removal from Google Search (Removals tool).
