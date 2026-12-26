@@ -33,3 +33,13 @@ Why: 119 impressions, 1 click, average position 23.7. Its queries overlap with a
 ## Finding: deep-ranked pages need content and links, not titles
 
 lead-response-time (372 impressions, position 64.8), ai-automation-philippines (238, position 45.1) and chatbot-roi-metrics (58, position 60.4) are too deep in the results for a title to matter. They need internal links from strong pages, outside mentions, and to be reworked to answer the query directly.
+
+## 2026-12-26: entity page /about and profile-link fixes
+
+- New page www.dijaedadula.com/about (Webcake f40d4eb0-20a2-4e32-91e6-b36f7a432004): answer-first bio, at-a-glance facts, milestones 2016 to 2020, how I work, honest limitation, profile links, FAQ. Schema: ProfilePage with Person (@id home#person) and sameAs LinkedIn, YouTube, Threads, IRD; FAQPage; BreadcrumbList.
+- The old /about page (2024, still listing Chatrace and ChatbotBuilder) moved to /about-2024 to free the URL. Page 6e1f4075-79ba-4f7f-911d-6c70e5089842, content kept.
+- Found: threads.com/@dijaedadula doesn't exist (Threads error page). The real profile is threads.com/@chatengr. It was in every post footer and every post's author schema.
+- Fixed: make_post.py author sameAs (now LinkedIn, YouTube, Threads @chatengr, IRD, /about) and template footer, so all new posts are correct.
+- Fixed on /home: Person schema html-box (h_ld01) sameAs, plus an About link in the footer (t_0105).
+- Still open: /home head-code schema (bhet) and the footer and author schema on roughly 80 older posts still link @dijaedadula. These need a batch update.
+- Re-measure: brand query "dijae dadula" (7 impressions at position 1.0 in the baseline) and whether AI assistants describe Dijae consistently.
