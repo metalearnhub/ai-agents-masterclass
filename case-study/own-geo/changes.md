@@ -56,3 +56,5 @@ lead-response-time (372 impressions, position 64.8), ai-automation-philippines (
 - At the owner's request, the /transparency page content was replaced with a "Page not available" notice, set to noindex, nofollow, and its schema and description removed.
 - Removed every link to it: footers on all pages, the /home footer, the /sitemap page entry, sitemap.xml, the post template. Retired tools/footer_link.py.
 - Requested removal from Google Search (Removals tool).
+
+- 2026-12-26: Transparency footer link removed from all 79 posts (t_2152 / footer ids) and republished. Live scan of 85 URLs: 0 links to /transparency, 0 registration-seal text. /transparency now a noindex placeholder; Search Console removal submitted.
