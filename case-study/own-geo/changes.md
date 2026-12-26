@@ -13,3 +13,23 @@ Why: Search Console (Oct 12 to Dec 24) showed 861 impressions and 0 clicks at an
 - Also updated: BlogPosting JSON-LD description, og:description, twitter:description. H1 and body unchanged.
 - Published, and checked live with a cache-buster. Reindexing requested in Search Console URL Inspection on 2026-12-26.
 - Re-measure: CTR and clicks for this page and these four queries, 28 days after 2026-12-27.
+
+## 2026-12-26: ai-chatbot-philippines (service page) title and description
+
+Why: 119 impressions, 1 click, average position 23.7. Its queries overlap with ai-chatbot-platforms-philippines (309 impressions, position 20.1). Both pages show for "chatbot philippines", "chatbot developer in the philippines" and "chatbots philippines", so they compete with each other. The service page should own the searches that show hiring intent. The platforms post keeps the comparison searches.
+
+- Old title: AI Chatbot Philippines: Done-for-You Builds | Dijae Dadula
+- New title: Chatbot Philippines: AI Chatbot Developer for Business
+- Old description: Done-for-you AI chatbots in the Philippines for Messenger, Instagram and websites: what is included, six project stages, cost lines and a launch checklist.
+- New description: Hire an AI chatbot developer in the Philippines: done-for-you chatbots for Messenger, Instagram and websites, with stages, costs and a launch checklist.
+- Also updated: Service JSON-LD description, og:description, twitter:description. H1 and body unchanged.
+- Published and checked live. Reindexing requested 2026-12-26.
+- Expectation: at position 20 or lower, a title change mostly helps CTR, not rank. Moving to page 1 needs internal links and outside mentions (the profile and entity steps).
+
+## Finding: ird.dijaedadula.com impressions are off-target
+
+161 impressions, 0 clicks, position 6.9, but 110 of them come from the queries "ird" (100) and "itd" (10). Those people are looking for other organizations called IRD. A new title won't turn them into clients, so no change. Brand-plus-service searches are the target instead.
+
+## Finding: deep-ranked pages need content and links, not titles
+
+lead-response-time (372 impressions, position 64.8), ai-automation-philippines (238, position 45.1) and chatbot-roi-metrics (58, position 60.4) are too deep in the results for a title to matter. They need internal links from strong pages, outside mentions, and to be reworked to answer the query directly.
