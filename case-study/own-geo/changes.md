@@ -50,3 +50,9 @@ lead-response-time (372 impressions, position 64.8), ai-automation-philippines (
 - Verified by fetching all 84 live pages: 0 links to @dijaedadula remain, and every page links /about.
 - Template footer (template/live_src.json) updated, so new posts inherit it.
 - Still open: the author schema inside each older post's head code still lists @dijaedadula in sameAs. The visible links, /home's Person block and /about are correct. Fixing the head code needs a full-source update per page, so it will happen as each post is next edited.
+
+## 2026-12-26: /transparency hidden (business registration page)
+
+- At the owner's request (the agency asked that the registration seal be taken down after reports of privacy leaks), the /transparency page content was replaced with a "Page not available" notice, set to noindex, nofollow, and its schema and description removed.
+- Removed every link to it: footers on all pages, the /home footer, the /sitemap page entry, sitemap.xml, the post template. Retired tools/footer_link.py.
+- Requested removal from Google Search (Removals tool).
