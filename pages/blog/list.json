@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "geo-philippines-service-business",
+   "title": "GEO for Service Businesses in the Philippines: Getting Recommended When Customers Ask AI",
+   "blurb": "How Filipino customers use AI to find services, why a Facebook-only presence falls short, and seven fixes to get recommended."
+  },
+  {
    "slug": "ai-automation-audit",
    "title": "The AI Automation Audit: Find the First Three Processes to Automate",
    "blurb": "Log a week of repeating work, score each task on five factors, apply three safety gates and pick the first three processes to automate."
