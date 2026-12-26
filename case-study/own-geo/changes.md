@@ -43,3 +43,10 @@ lead-response-time (372 impressions, position 64.8), ai-automation-philippines (
 - Fixed on /home: Person schema html-box (h_ld01) sameAs, plus an About link in the footer (t_0105).
 - Still open: /home head-code schema (bhet) and the footer and author schema on roughly 80 older posts still link @dijaedadula. These need a batch update.
 - Re-measure: brand query "dijae dadula" (7 impressions at position 1.0 in the baseline) and whether AI assistants describe Dijae consistently.
+
+## 2026-12-26: sitewide footer fix (Threads link + About link)
+
+- Patched the footer on 82 live pages, plus /about: Threads now links threads.com/@chatengr (the old @dijaedadula link went to a "page not found" screen), and every footer now has an About link to /about. Page list: footer-batch-2026-12-26.txt.
+- Verified by fetching all 84 live pages: 0 links to @dijaedadula remain, and every page links /about.
+- Template footer (template/live_src.json) updated, so new posts inherit it.
+- Still open: the author schema inside each older post's head code still lists @dijaedadula in sameAs. The visible links, /home's Person block and /about are correct. Fixing the head code needs a full-source update per page, so it will happen as each post is next edited.
