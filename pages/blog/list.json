@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "automation-dashboard",
+   "title": "A One-Page Small Business KPI Dashboard for Leads, Replies and Bookings",
+   "blurb": "Six numbers and one alarm that show whether your chatbot, follow-up and bookings work, with a Google Sheets build and a weekly routine."
+  },
+  {
    "slug": "geo-philippines-service-business",
    "title": "GEO for Service Businesses in the Philippines: Getting Recommended When Customers Ask AI",
    "blurb": "How Filipino customers use AI to find services, why a Facebook-only presence falls short, and seven fixes to get recommended."

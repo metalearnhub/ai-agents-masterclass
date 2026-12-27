@@ -1,0 +1,200 @@
+<div class="dd-article">
+<!--COVER-->
+<p>A small business KPI dashboard for an automated sales channel needs six numbers and one alarm on a single page: new leads, median first-reply time, the share of leads answered within five minutes, qualified leads, bookings and show rate, plus a count of conversations still waiting for a reply. If those seven figures fit on one screen and update on their own, you can tell in two minutes whether your chatbot, your follow-up and your team are turning messages into appointments.</p>
+<p>This guide is for owners and operators who already run a chatbot, a booking link or an automated follow-up and can't answer the simple question "is it working?" You'll get the six numbers with exact definitions, a one-sheet event log any tool can write to, copy-paste Google Sheets formulas, a one-page view in Looker Studio, a weekly reading routine and a checklist to prove the dashboard is telling the truth.</p>
+
+<div class="dd-tldr">
+<p class="dd-tldr-title">What you will get</p>
+<ul>
+<li>The <b>six numbers and one alarm</b> that belong on a chatbot dashboard, each with a definition.</li>
+<li>A <b>one-sheet event log</b> layout that your chatbot, CRM and booking tool can all feed.</li>
+<li><b>Copy-paste formulas</b> for a KPI dashboard in Google Sheets.</li>
+<li>How to turn it into a <b>one-page dashboard</b> in Looker Studio, free.</li>
+<li>A <b>15-minute weekly routine</b> and a <b>QA checklist</b> with acceptance criteria.</li>
+</ul>
+</div>
+
+<div class="dd-toc"><p class="dd-toc-title">On this page</p>
+<ol>
+<li><a href="#what">What should a small business KPI dashboard show?</a></li>
+<li><a href="#six">Which six numbers belong on a chatbot dashboard?</a></li>
+<li><a href="#log">How do you collect the data in one sheet?</a></li>
+<li><a href="#sheets">How do you build it in Google Sheets?</a></li>
+<li><a href="#onepage">How do you turn it into a one-page view?</a></li>
+<li><a href="#weekly">How do you read it every week?</a></li>
+<li><a href="#qa">How do you know the dashboard is right?</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ol></div>
+
+<h2 id="what">1. What should a small business KPI dashboard show?</h2>
+<p>Most KPI dashboard guides list dozens of metrics across finance, marketing and operations. That's useful for a finance team, but it buries the one path an automated sales channel exists to move: a message comes in, someone answers, the lead qualifies, the lead books, and the customer shows up. Xero's small business KPI guide, published December 16, 2026, recommends that most small businesses track four to six KPIs. For reference, check the guide <a href="https://www.xero.com/us/resources/small-business-guides/business-management/kpis/" target="_blank" rel="noopener">here</a>.</p>
+<p>The same discipline applies here. A one-page dashboard for your automation should show each step of that path once, in the same order, with the same date range. Revenue and cost per lead still matter, and the ROI math lives in <a href="https://www.dijaedadula.com/chatbot-roi-metrics">The 5 Chatbot ROI Metrics That Matter</a>. This page is the daily and weekly view underneath it.</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 270" role="img" aria-labelledby="ad1t ad1d" xmlns="http://www.w3.org/2000/svg">
+<title id="ad1t">The path the dashboard follows</title>
+<desc id="ad1d">Five boxes in a row connected by arrows: lead, first reply, qualified, booked, showed. Each box names its dashboard number. The final box, showed, is highlighted green. Below, a separate alarm box counts conversations waiting more than 24 hours.</desc>
+<defs><linearGradient id="adg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient><marker id="ada" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8a8f94"/></marker></defs>
+<rect x="0" y="0" width="640" height="270" rx="14" fill="url(#adg1)"/>
+<text x="24" y="34" class="svg-k">FIGURE · ONE PATH, SIX NUMBERS</text>
+<g fill="#17191b" stroke="#3a3f43" stroke-width="1.5"><rect x="20" y="62" width="104" height="92" rx="12"/><rect x="144" y="62" width="104" height="92" rx="12"/><rect x="268" y="62" width="104" height="92" rx="12"/><rect x="392" y="62" width="104" height="92" rx="12"/></g>
+<rect x="516" y="62" width="104" height="92" rx="12" fill="#10302a" stroke="#3fbfa6" stroke-width="2"/>
+<text x="72" y="96" class="svg-t" text-anchor="middle">Lead</text><text x="72" y="120" class="svg-s" text-anchor="middle">new leads</text>
+<text x="196" y="96" class="svg-t" text-anchor="middle">Reply</text><text x="196" y="120" class="svg-s" text-anchor="middle">median time</text><text x="196" y="138" class="svg-s" text-anchor="middle">% in 5 min</text>
+<text x="320" y="96" class="svg-t" text-anchor="middle">Qualified</text><text x="320" y="120" class="svg-s" text-anchor="middle">qualified</text><text x="320" y="138" class="svg-s" text-anchor="middle">leads</text>
+<text x="444" y="96" class="svg-t" text-anchor="middle">Booked</text><text x="444" y="120" class="svg-s" text-anchor="middle">bookings</text>
+<text x="568" y="96" class="svg-t" text-anchor="middle">Showed</text><text x="568" y="120" class="svg-s" text-anchor="middle">show rate</text>
+<g stroke="#8a8f94" stroke-width="2" marker-end="url(#ada)"><line x1="126" y1="108" x2="140" y2="108"/><line x1="250" y1="108" x2="264" y2="108"/><line x1="374" y1="108" x2="388" y2="108"/><line x1="498" y1="108" x2="512" y2="108"/></g>
+<rect x="144" y="184" width="352" height="56" rx="12" fill="#17191b" stroke="#3fbfa6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="320" y="208" class="svg-k" text-anchor="middle">ALARM</text><text x="320" y="228" class="svg-s" text-anchor="middle">conversations waiting more than 24 hours</text>
+</svg>
+<figcaption><b>Figure N.</b> Every number on the page maps to one step of the path from first message to a kept appointment, plus one alarm.</figcaption>
+</figure>
+
+<h2 id="six">2. Which six numbers belong on a chatbot dashboard?</h2>
+<p>A chatbot analytics dashboard from a vendor usually shows sessions, messages and chat length. Those tell you the bot is busy, not that it's earning. These six numbers, plus the alarm, tell you whether the whole system works. Write the definitions down once and never change them mid-quarter.</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Number</th><th>Definition</th><th>Why it's on the page</th></tr></thead>
+<tbody>
+<tr><td>New leads</td><td>First-time conversations or form entries created in the period, one per person</td><td>Volume: did marketing deliver?</td></tr>
+<tr><td>Median first-reply time</td><td>Minutes from the lead's first message to the first reply that answers it (bot or human), middle value</td><td>Speed; the median ignores one weekend outlier</td></tr>
+<tr><td>Replied within 5 minutes</td><td>Share of new leads whose first reply came in 5 minutes or less</td><td>Shows the slow tail the median hides</td></tr>
+<tr><td>Qualified leads</td><td>New leads that met your written qualification rule</td><td>Fit: are the right people coming in?</td></tr>
+<tr><td>Bookings</td><td>Appointments or calls booked in the period</td><td>The step that turns chat into revenue</td></tr>
+<tr><td>Show rate</td><td>Appointments in the period that were attended, divided by appointments in the period with an outcome recorded</td><td>A booking that doesn't show is not a sale</td></tr>
+<tr><td>Alarm: waiting over 24 hours</td><td>Open conversations where the customer's last message has had no reply for more than 24 hours</td><td>The silent leak automation is meant to stop</td></tr>
+</tbody>
+</table></div>
+<p>Speed earns two numbers, which makes this a lead response time dashboard as much as a KPI page, because speed is the one thing most automations are bought to fix. In a 2011 Harvard Business Review study of online leads, companies that contacted a lead within an hour were nearly seven times as likely to qualify it as those that waited even an hour longer, as summarized by <a href="https://www.smartcompany.com.au/marketing/20110704-are-you-letting-online-leads-go-cold/" target="_blank" rel="noopener">SmartCompany</a>. The full evidence is in <a href="https://www.dijaedadula.com/lead-response-time">Lead Response Time: Why the First Five Minutes Decide Who Wins the Customer</a>.</p>
+<div class="dd-note"><span class="dd-note-label">Dijae's rule</span><p>If a number on the dashboard doesn't change a decision you would make this week, take it off. One page, six numbers, one alarm. Anything else goes on a second tab that nobody has to read on Monday morning.</p></div>
+
+<h2 id="log">3. How do you collect the data in one sheet?</h2>
+<p>The trick that keeps this simple: don't build the dashboard from five tools. Build it from one event log, one row per lead, that every tool writes to. Most chatbot, CRM and booking tools can add or update a Google Sheets row, either natively or through a connector such as Zapier or Make. Check your own tool's integration list before you plan around it.</p>
+<p>Create a sheet named <b>Log</b> with these columns, one header row, nothing else on the tab:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Column</th><th>Field</th><th>Written by</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>lead_id</td><td>Chatbot or CRM (contact ID)</td></tr>
+<tr><td>B</td><td>created_at (date and time)</td><td>Chatbot or form, at first message</td></tr>
+<tr><td>C</td><td>channel (Messenger, Instagram, web, phone)</td><td>Chatbot or form</td></tr>
+<tr><td>D</td><td>first_reply_at</td><td>Chatbot or inbox, at the first real answer</td></tr>
+<tr><td>E</td><td>first_reply_by (bot or human)</td><td>Chatbot or inbox</td></tr>
+<tr><td>F</td><td>qualified (Y or N)</td><td>Chatbot tag or CRM stage</td></tr>
+<tr><td>G</td><td>booked_at</td><td>Booking tool, when the booking is made</td></tr>
+<tr><td>H</td><td>appointment_at</td><td>Booking tool</td></tr>
+<tr><td>I</td><td>showed (Y or N)</td><td>Staff or CRM, after the appointment</td></tr>
+<tr><td>J</td><td>waiting_since (blank when answered)</td><td>Inbox or chatbot</td></tr>
+<tr><td>K</td><td>reply_minutes</td><td>Formula (next section)</td></tr>
+</tbody>
+</table></div>
+<p>If your tools can't write every column yet, start with A, B, D, G and H. Those five already give you leads, speed and bookings. Qualification and show rate can be filled by hand for a month while you wire the rest. The stage names should match your CRM pipeline; <a href="https://www.dijaedadula.com/crm-pipeline-stages-service-business">CRM Pipeline Stages for Service Businesses</a> shows a set that fits most service businesses.</p>
+<div class="dd-warn"><span class="dd-note-label">Watch out</span><p>An auto-reply that says "Thanks, we'll get back to you" is not a first reply. Stamp first_reply_at when the lead gets a real answer or a real next step, or your speed numbers will look perfect while customers wait.</p></div>
+
+<h2 id="sheets">4. How do you build a KPI dashboard in Google Sheets?</h2>
+<p>Add a second tab named <b>Dashboard</b>. Put the start of the week in B1 and <code>=B1+7</code> (the start of the next week) in B2, so every formula uses the same date range. Columns B, D, G, H and J on the Log tab must hold real date-time values, not text; if a connector writes dates as text, the date comparisons quietly return zero. First, add the helper column to the Log tab. Paste this into K1:</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>={&quot;reply_minutes&quot;; ARRAYFORMULA(IF(D2:D=&quot;&quot;, &quot;&quot;, ROUND((D2:D-B2:B)*1440, 1)))}</code></pre></div>
+<p>Then the Dashboard tab. Type these labels in A4 to A10:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Row</th><th>Label in column A</th></tr></thead>
+<tbody><tr><td>4</td><td>New leads</td></tr><tr><td>5</td><td>Median first-reply time (minutes)</td></tr><tr><td>6</td><td>Replied within 5 minutes (%)</td></tr><tr><td>7</td><td>Qualified leads</td></tr><tr><td>8</td><td>Bookings</td></tr><tr><td>9</td><td>Show rate (%)</td></tr><tr><td>10</td><td>Alarm: waiting over 24 hours</td></tr></tbody>
+</table></div>
+<p>Click B4 and paste the block below. Each line lands in its own row, B4 to B10, in the same order as the labels:</p>
+<div class="dd-code"><button class="dd-copy" type="button">Copy</button><pre><code>=COUNTIFS(Log!$B:$B, &quot;&gt;=&quot;&amp;B1, Log!$B:$B, &quot;&lt;&quot;&amp;B2)
+=IFERROR(MEDIAN(FILTER(Log!$K$2:$K, Log!$B$2:$B&gt;=B1, Log!$B$2:$B&lt;B2, Log!$K$2:$K&lt;&gt;&quot;&quot;)), &quot;-&quot;)
+=IFERROR(COUNTIFS(Log!$B:$B, &quot;&gt;=&quot;&amp;B1, Log!$B:$B, &quot;&lt;&quot;&amp;B2, Log!$K:$K, &quot;&lt;=5&quot;) / B4, &quot;-&quot;)
+=COUNTIFS(Log!$B:$B, &quot;&gt;=&quot;&amp;B1, Log!$B:$B, &quot;&lt;&quot;&amp;B2, Log!$F:$F, &quot;Y&quot;)
+=COUNTIFS(Log!$G:$G, &quot;&gt;=&quot;&amp;B1, Log!$G:$G, &quot;&lt;&quot;&amp;B2)
+=IFERROR(COUNTIFS(Log!$H:$H, &quot;&gt;=&quot;&amp;B1, Log!$H:$H, &quot;&lt;&quot;&amp;B2, Log!$I:$I, &quot;Y&quot;) / COUNTIFS(Log!$H:$H, &quot;&gt;=&quot;&amp;B1, Log!$H:$H, &quot;&lt;&quot;&amp;B2, Log!$I:$I, &quot;&lt;&gt;&quot;), &quot;-&quot;)
+=COUNTIFS(Log!$J:$J, &quot;&lt;&quot;&amp;(NOW()-1))</code></pre></div>
+<p>Format B6 and B9 as percentages. COUNTIFS counts rows that meet every condition you give it. For reference, check the documentation <a href="https://support.google.com/docs/answer/3256550" target="_blank" rel="noopener">here</a>. The Log references are locked with $ signs, so you can copy column B to C, D and E, put earlier week start dates in row 1, and get four weeks side by side: enough to see a trend without a chart.</p>
+
+<h2 id="onepage">5. How do you turn it into a one-page dashboard?</h2>
+<p>The Sheets tab is enough for many owners. If you want tiles and a trend line you can share with a partner or a team lead, connect the Log tab to Looker Studio, Google's free reporting tool. A Google Sheets data source connects to a single worksheet, so point it at Log, not at Dashboard. For reference, check the documentation <a href="https://docs.cloud.google.com/looker/docs/studio/connect-to-google-sheets" target="_blank" rel="noopener">here</a>.</p>
+<p>Keep the Log tab clean: one header row and the same type of value in every cell of a column. Google's tutorial also advises leaving totals rows out of the data source and letting Looker Studio calculate totals; otherwise scorecards double-count. For reference, check the documentation <a href="https://docs.cloud.google.com/looker/docs/studio/tutorial-create-a-google-sheets-data-source" target="_blank" rel="noopener">here</a>.</p>
+<p>Lay the page out in the order of the path: a row of scorecards (leads, median reply, within 5 minutes, qualified, bookings, show rate), the alarm in its own tile, and one line chart of leads and bookings by week underneath. Add a date-range control at the top so every tile uses the same period.</p>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 330" role="img" aria-labelledby="ad2t ad2d" xmlns="http://www.w3.org/2000/svg">
+<title id="ad2t">Example layout of the one-page dashboard</title>
+<desc id="ad2d">A mock dashboard with illustrative figures: a top row of six tiles reading 42 new leads, 3 minutes median reply, 71 percent within 5 minutes, 18 qualified, 11 bookings and 82 percent show rate; an alarm tile reading 2 waiting over 24 hours, highlighted green; and a simple four-week line chart of leads and bookings underneath.</desc>
+<defs><linearGradient id="adg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="330" rx="14" fill="url(#adg2)"/>
+<text x="24" y="32" class="svg-k">FIGURE · ONE PAGE (ILLUSTRATIVE FIGURES)</text>
+<g fill="#17191b" stroke="#3a3f43" stroke-width="1.5">
+<rect x="20" y="50" width="92" height="74" rx="10"/><rect x="120" y="50" width="92" height="74" rx="10"/><rect x="220" y="50" width="92" height="74" rx="10"/><rect x="320" y="50" width="92" height="74" rx="10"/><rect x="420" y="50" width="92" height="74" rx="10"/><rect x="520" y="50" width="100" height="74" rx="10"/></g>
+<text x="66" y="90" class="svg-num" text-anchor="middle">42</text><text x="66" y="112" class="svg-s" text-anchor="middle">new leads</text>
+<text x="166" y="90" class="svg-num" text-anchor="middle">3 min</text><text x="166" y="112" class="svg-s" text-anchor="middle">median reply</text>
+<text x="266" y="90" class="svg-num" text-anchor="middle">71%</text><text x="266" y="112" class="svg-s" text-anchor="middle">in 5 min</text>
+<text x="366" y="90" class="svg-num" text-anchor="middle">18</text><text x="366" y="112" class="svg-s" text-anchor="middle">qualified</text>
+<text x="466" y="90" class="svg-num" text-anchor="middle">11</text><text x="466" y="112" class="svg-s" text-anchor="middle">bookings</text>
+<text x="570" y="90" class="svg-num" text-anchor="middle">82%</text><text x="570" y="112" class="svg-s" text-anchor="middle">show rate</text>
+<rect x="20" y="136" width="160" height="170" rx="10" fill="#10302a" stroke="#3fbfa6" stroke-width="2"/>
+<text x="100" y="170" class="svg-k" text-anchor="middle">ALARM</text><text x="100" y="222" class="svg-num" text-anchor="middle" style="font-size:40px">2</text><text x="100" y="256" class="svg-s" text-anchor="middle">waiting over</text><text x="100" y="276" class="svg-s" text-anchor="middle">24 hours</text>
+<rect x="192" y="136" width="428" height="170" rx="10" fill="#17191b" stroke="#3a3f43" stroke-width="1.5"/>
+<g stroke="#2a2e31" stroke-width="1"><line x1="222" y1="172" x2="600" y2="172"/><line x1="222" y1="212" x2="600" y2="212"/><line x1="222" y1="252" x2="600" y2="252"/></g>
+<line x1="222" y1="276" x2="600" y2="276" stroke="#8a8f94" stroke-width="1.5"/>
+<polyline points="250,212 360,200 470,188 580,180" fill="none" stroke="#b5b9bd" stroke-width="3"/>
+<polyline points="250,256 360,250 470,246 580,236" fill="none" stroke="#3fbfa6" stroke-width="3"/>
+<text x="250" y="296" class="svg-ax" text-anchor="middle">WK 1</text><text x="360" y="296" class="svg-ax" text-anchor="middle">WK 2</text><text x="470" y="296" class="svg-ax" text-anchor="middle">WK 3</text><text x="580" y="296" class="svg-ax" text-anchor="middle">WK 4</text>
+<text x="222" y="158" class="svg-s">leads (grey) and bookings (green) by week</text>
+</svg>
+<figcaption><b>Figure N.</b> Every figure in this mock-up is an illustrative example. The layout follows the path left to right, and the alarm sits on its own so it can't hide.</figcaption>
+</figure>
+
+<h2 id="weekly">6. How do you read the dashboard every week?</h2>
+<p>A dashboard nobody reads is decoration. Book 15 minutes at the same time every week and read it in the order of the path, because the first broken step explains most of what happens after it.</p>
+<ol>
+<li><b>Alarm first.</b> If it isn't zero, open those conversations and answer them before anything else. Then find out why they were missed: a handoff that never fired, an after-hours gap, a new question the bot can't handle.</li>
+<li><b>Leads.</b> Compare with the last three weeks. A drop is usually a marketing or ad problem, not an automation problem.</li>
+<li><b>Speed.</b> If the median is fine but the within-5-minutes share fell, look at the slow tail: nights, weekends, human-only channels.</li>
+<li><b>Qualified, then bookings.</b> If leads rose but qualified didn't, your targeting or your qualification questions changed. If qualified held but bookings fell, look at the booking step: link, available slots, the way the offer is phrased.</li>
+<li><b>Show rate.</b> If it drops, check your reminders. The research and a two-reminder schedule are in <a href="https://www.dijaedadula.com/appointment-no-show-reminders">Appointment No-Shows: Reminder Systems That Actually Work</a>.</li>
+<li><b>Write one action.</b> One change, one owner, checked next week. If the chatbot itself needs review, use the routine in <a href="https://www.dijaedadula.com/ai-agent-monitoring-weekly-review">AI Agent Monitoring After Launch</a>.</li>
+</ol>
+
+<h2 id="qa">7. How do you know the dashboard is right?</h2>
+<p>A wrong dashboard is worse than none, because people act on it. Before you trust it, run these checks once, and again after any change to a tool or a workflow.</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Check</th><th>How to test it</th><th>Done when</th></tr></thead>
+<tbody>
+<tr><td>Leads match the source</td><td>Count new conversations in your inbox for one week by hand</td><td>Dashboard and hand count agree, or the gap is explained</td></tr>
+<tr><td>Speed is real</td><td>Send three test messages at different hours; time the first real answer</td><td>Each test row shows the right first_reply_at</td></tr>
+<tr><td>No duplicates</td><td>Message twice from the same account</td><td>One row, not two</td></tr>
+<tr><td>Bookings line up</td><td>Compare a week of bookings with the booking tool's own list</td><td>Same count</td></tr>
+<tr><td>Show rate has outcomes</td><td>Look for past appointments with a blank showed column</td><td>No blanks older than two days</td></tr>
+<tr><td>Alarm fires</td><td>Leave one test message unanswered for a day</td><td>Alarm reads 1, then 0 after you reply</td></tr>
+</tbody>
+</table></div>
+<p>If you're not sure which process to measure first, start with the one the <a href="https://www.dijaedadula.com/ai-automation-audit">AI Automation Audit</a> tells you to automate, and build the dashboard for that path alone.</p>
+<p>An honest limitation: this dashboard shows what happened, not why. A falling show rate can come from weak reminders, a bad slot time or a price surprise, and the numbers alone can't tell those apart. It's also only as good as the timestamps your tools write; if one tool skips a field, a number goes quietly wrong. Pair the numbers with reading a handful of real conversations every week.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is a small business KPI dashboard?</h3>
+<p>A small business KPI dashboard is one page that shows the few numbers that tell an owner whether the business is on track. For an automated sales channel, that means leads, reply speed, qualified leads, bookings, show rate and an alarm for unanswered conversations.</p>
+<h3>What should a chatbot analytics dashboard track?</h3>
+<p>Track outcomes, not activity: how fast leads get a real answer, how many qualify, how many book and how many show. Sessions and message counts are useful for debugging the bot, not for judging it.</p>
+<h3>Can I build a KPI dashboard in Google Sheets for free?</h3>
+<p>Yes. A Log tab, a Dashboard tab with COUNTIFS and FILTER formulas, and an optional Looker Studio report on top cost nothing beyond a Google account.</p>
+<h3>How often should I check my lead generation dashboard?</h3>
+<p>Glance at the alarm daily and read the full page once a week, in a fixed 15-minute slot. Weekly is frequent enough to fix problems and slow enough to see real trends.</p>
+<h3>What is a good lead response time to show on the dashboard?</h3>
+<p>Aim for a median of a few minutes and a high share answered within five minutes. The Harvard Business Review study cited above found that contacting a lead within an hour made it nearly seven times as likely to qualify, so faster is better, and a median of minutes is a sensible target.</p>
+
+<div class="dd-cta">
+<p class="dd-cta-title">Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href="https://grow.dijaedadula.com/newsletter">Subscribe</a>. Want help wiring your chatbot, CRM and booking tool into one dashboard? <a href="https://www.dijaedadula.com/book">Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class="dd-refs">
+<li><a href="https://www.xero.com/us/resources/small-business-guides/business-management/kpis/" target="_blank" rel="noopener">KPIs for business: a complete guide for small business owners</a>, Xero, published December 16, 2026.</li>
+<li><a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">The Short Life of Online Sales Leads</a>, Oldroyd, McElheran and Elkington, Harvard Business Review, March 2011. Figures as summarized by <a href="https://www.smartcompany.com.au/marketing/20110704-are-you-letting-online-leads-go-cold/" target="_blank" rel="noopener">SmartCompany</a>, July 2011.</li>
+<li><a href="https://support.google.com/docs/answer/3256550" target="_blank" rel="noopener">COUNTIFS</a>, Google Docs Editors Help.</li>
+<li><a href="https://docs.cloud.google.com/looker/docs/studio/connect-to-google-sheets" target="_blank" rel="noopener">Connect to Google Sheets</a>, Looker Studio documentation. Accessed December 27, 2026.</li>
+<li><a href="https://docs.cloud.google.com/looker/docs/studio/tutorial-create-a-google-sheets-data-source" target="_blank" rel="noopener">Tutorial: Create a Google Sheets data source</a>, Looker Studio documentation. Accessed December 27, 2026.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class="dd-more">
+<li><a href="https://www.dijaedadula.com/chatbot-roi-metrics">How Much Does an AI Agent Save? The 5 Chatbot ROI Metrics That Matter</a></li>
+<li><a href="https://www.dijaedadula.com/lead-response-time">Lead Response Time: Why the First Five Minutes Decide Who Wins the Customer</a></li>
+<li><a href="https://www.dijaedadula.com/ai-agent-monitoring-weekly-review">AI Agent Monitoring After Launch: A Weekly Review Routine</a></li>
+<li><a href="https://www.dijaedadula.com/blog">See all posts on the blog</a></li>
+</ul>
+</div>
