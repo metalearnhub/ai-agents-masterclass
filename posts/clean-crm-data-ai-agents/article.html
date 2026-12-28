@@ -1,0 +1,200 @@
+<div class="dd-article dd-b">
+<!--COVER-->
+<div class="dd-brief">
+<p class="dd-brief-title">The 60-second brief</p>
+<ol>
+<li>CRM data quality changes the moment an AI agent can write to your CRM. The agent becomes a new team member that works fast, never gets tired and repeats its mistakes at scale.</li>
+<li>Before you switch on write access, decide which fields the agent may change alone, which go to a review queue, and which only a person may touch.</li>
+<li>Then enforce field rules at the write point, search before every create, log every write with a reason, and score the data every week.</li>
+</ol>
+<p class="dd-decision">Decision: no agent gets write access until its permission map, duplicate check and write log are in place and tested.</p>
+</div>
+<div class="dd-tiles">
+<div class="dd-tile"><b>$12.9M+</b><span>at least this much, the average yearly cost of poor data quality per organization, according to Gartner research from 2020</span></div>
+<div class="dd-tile"><b>54%</b><span>of 4,050 sales professionals had already used AI agents (Salesforce 2026 State of Sales, as reported by SD Times)</span></div>
+<div class="dd-tile"><b>3</b><span>write tiers: automate, queue for review, human decides</span></div>
+</div>
+<p>This brief is for owners, sales managers and operations leads who already run a CRM, whether HubSpot, Salesforce, GoHighLevel, Pipedrive or a custom one, and are about to let a chatbot, an AI agent or an automation write to it. It covers five moves, in the order you should make them.</p>
+<nav class="dd-toc" aria-label="Table of contents">
+<p class="dd-toc-title">In this brief</p>
+<ol>
+<li><a href="#map">Move 01: Map what the agent may write</a></li>
+<li><a href="#rules">Move 02: Enforce field rules at the write point</a></li>
+<li><a href="#dupes">Move 03: Search before you create</a></li>
+<li><a href="#log">Move 04: Log every write</a></li>
+<li><a href="#score">Move 05: Score CRM data quality weekly</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+
+<p class="dd-kicker">Move 01 · Permission</p>
+<h2 id="map">Map what the agent may write before it writes anything</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>A one-page map of every field and action, sorted into three tiers.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>An AI CRM integration that can write everywhere will eventually write something wrong where it costs money.</p></div>
+<div><span class="dd-lab">Do this</span><p>Sort fields by how easy a mistake is to undo and how much it costs.</p></div>
+</div>
+<p>The useful question isn't whether to let AI agents into the CRM. It's which writes they may make alone. Florin Tatulea of ZoomInfo, drawing on podcast interviews with about 50 senior go-to-market leaders at US companies with more than 1,000 employees, sorts CRM actions into three tiers: fully automate enrichment and data validation where errors cost time, automate with a review queue for scoring, routing and fuzzy duplicate merges, and leave opportunity creation, stage changes, amounts and close dates to a person. For reference, check the article <a href="https://pipeline.zoominfo.com/operations/ai-agents-in-crm" target="_blank" rel="noopener">here</a>.</p>
+<p>A service business can use the same logic with smaller stakes. Here is a starting map:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Tier</th><th>Examples of what the agent does</th><th>Rule</th></tr></thead>
+<tbody>
+<tr><td><b>1. Automate</b></td><td>Log a conversation summary, add a tag, fill a missing phone format, set lead source</td><td>Agent writes alone; every write is logged</td></tr>
+<tr><td><b>2. Review queue</b></td><td>Create a new contact, merge a likely duplicate, change owner, set a qualification status</td><td>Agent proposes; a person approves in a daily queue</td></tr>
+<tr><td><b>3. Human decides</b></td><td>Change a deal stage, amount, close date, discount or a won/lost outcome; delete anything</td><td>Agent may draft with evidence; only a person saves</td></tr>
+</tbody>
+</table></div>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 380" role="img" aria-labelledby="cx1t cx1d" xmlns="http://www.w3.org/2000/svg">
+<title id="cx1t">Which CRM writes an agent may make alone</title>
+<desc id="cx1d">A two-by-two matrix. The horizontal axis runs from easy to undo to hard to undo. The vertical axis runs from low cost of error to high cost of error. Bottom left, easy to undo and low cost, is highlighted green and labelled automate: tags, summaries, formatting. Top left and bottom right are labelled review queue: new contacts, merges, owner changes. Top right, hard to undo and high cost, is labelled human decides: deal stage, amount, close date, deletes.</desc>
+<defs><linearGradient id="cxg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="380" rx="14" fill="url(#cxg1)"/>
+<text x="24" y="34" class="svg-k">EXHIBIT · WRITE TIERS BY REVERSIBILITY AND COST</text>
+<rect x="110" y="196" width="250" height="124" rx="10" fill="#10302a" stroke="#3fbfa6" stroke-width="2"/>
+<rect x="370" y="196" width="250" height="124" rx="10" fill="#17191b" stroke="#2e3a42" stroke-width="1.5"/>
+<rect x="110" y="62" width="250" height="124" rx="10" fill="#17191b" stroke="#2e3a42" stroke-width="1.5"/>
+<rect x="370" y="62" width="250" height="124" rx="10" fill="#17191b" stroke="#8b98a3" stroke-width="2"/>
+<text x="235" y="244" class="svg-t" text-anchor="middle">AUTOMATE</text><text x="235" y="268" class="svg-s" text-anchor="middle">tags, summaries,</text><text x="235" y="286" class="svg-s" text-anchor="middle">formatting fixes</text>
+<text x="495" y="244" class="svg-t" text-anchor="middle">REVIEW QUEUE</text><text x="495" y="268" class="svg-s" text-anchor="middle">merges, new contacts</text>
+<text x="235" y="110" class="svg-t" text-anchor="middle">REVIEW QUEUE</text><text x="235" y="134" class="svg-s" text-anchor="middle">owner changes,</text><text x="235" y="152" class="svg-s" text-anchor="middle">qualification status</text>
+<text x="495" y="110" class="svg-t" text-anchor="middle">HUMAN DECIDES</text><text x="495" y="134" class="svg-s" text-anchor="middle">stage, amount,</text><text x="495" y="152" class="svg-s" text-anchor="middle">close date, deletes</text>
+<line x1="100" y1="330" x2="620" y2="330" stroke="#8b98a3" stroke-width="1.5"/><line x1="100" y1="56" x2="100" y2="330" stroke="#8b98a3" stroke-width="1.5"/>
+<text x="110" y="352" class="svg-ax">EASY TO UNDO</text><text x="620" y="352" class="svg-ax" text-anchor="end">HARD TO UNDO</text>
+<text x="88" y="320" class="svg-ax" text-anchor="start" transform="rotate(-90 88 320)">LOW COST</text><text x="88" y="66" class="svg-ax" text-anchor="end" transform="rotate(-90 88 66)">HIGH COST</text>
+</svg>
+<figcaption><b>Exhibit 1.</b> The easier a write is to undo and the cheaper a mistake, the more autonomy the agent gets; everything else waits for a person.</figcaption>
+</figure>
+<p>Give the agent its own CRM user or API key with only the permissions its tier map allows. Never connect it with an admin login. If you connect tools through MCP, the permission ladder in <a href="https://www.dijaedadula.com/mcp-ai-agent-business-tools">Build an AI Agent That Uses Your Business Tools With MCP</a> applies here.</p>
+
+<p class="dd-kicker">Move 02 · Validate</p>
+<h2 id="rules">Enforce field rules at the write point</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Written rules for every field the agent may touch: format, allowed values, required or not.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>An agent fills fields with whatever the conversation gave it unless something stops it.</p></div>
+<div><span class="dd-lab">Do this</span><p>Check each value before it's saved, in the CRM and in the agent's own write step.</p></div>
+</div>
+<p>Most CRMs support CRM field validation: rules a value must pass before it's saved. HubSpot, for example, can require a format, block spaces or symbols, require unique values and limit dates or numbers. Its documentation also lists exceptions: validation rules are not currently enforced when values are set through workflows, chatflows, meeting scheduling pages or forms built in the legacy editor. For reference, check the documentation <a href="https://knowledge.hubspot.com/properties/set-validation-rules-for-properties" target="_blank" rel="noopener">here</a>.</p>
+<p>The lesson travels beyond one vendor: don't assume a CRM rule catches an automated writer. Put the same rules in the agent's write step, so a bad value is rejected and logged before it reaches the record. Keep the rules short and concrete:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Field</th><th>Rule the agent must pass</th><th>If it fails</th></tr></thead>
+<tbody>
+<tr><td>Phone</td><td>One format for every record, including country code</td><td>Save nothing; flag for a person</td></tr>
+<tr><td>Email</td><td>Valid format, lowercase, no spaces</td><td>Save nothing; ask the customer again</td></tr>
+<tr><td>Lead source</td><td>One value from a fixed list</td><td>Set to "Unknown", never invent a new value</td></tr>
+<tr><td>Qualification status</td><td>One value from a fixed list, with the evidence in a note</td><td>Send to the review queue</td></tr>
+<tr><td>Free-text notes</td><td>Summary only; no payment card or ID numbers</td><td>Strip the sensitive part; log the removal</td></tr>
+</tbody>
+</table></div>
+<p>The last row matters for privacy as much as quality. If you collect leads in the Philippines, the consent and breach rules in <a href="https://www.dijaedadula.com/data-privacy-act-chatbots-philippines">the Data Privacy Act for chatbots</a> apply to what the agent writes, not just to what the customer types.</p>
+
+<p class="dd-kicker">Move 03 · Deduplicate</p>
+<h2 id="dupes">Search before you create, so duplicate records never start</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>A lookup on fixed match keys before the agent creates any contact or deal.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>CRM duplicate records split one customer's history across two records, and both look real.</p></div>
+<div><span class="dd-lab">Do this</span><p>Match on email first, then phone; update on an exact match, queue anything fuzzy.</p></div>
+</div>
+<p>Duplicates are one of the easiest ways for an agent to damage a CRM, and they come from two places. The first is identity: a customer messages on Messenger, then emails, and the agent creates a second record. Salesforce handles this with matching rules that define what counts as a duplicate and duplicate rules that warn or block before a record is saved. For reference, check the documentation <a href="https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2" target="_blank" rel="noopener">here</a>.</p>
+<p>The second source is plumbing. In a November 2026 SD Times article on AI agents writing to CRMs, the author describes how a retried request after a timeout meant one CRM write could go out up to three times, and the fix: once a request is sent, only read requests are retried; a write that times out is recorded as possibly done and never re-sent blindly. For reference, check the article <a href="https://sdtimes.com/crm/your-crm-sync-is-lossy-heres-what-ai-agents-need-to-do-instead/" target="_blank" rel="noopener">here</a>.</p>
+<p>The rule for the agent is simple: look up, then decide. An exact match on a normalized email or phone means update the existing record. A near match, such as the same name with a different phone, goes to the review queue. No match means propose a new record for the review queue, or create it directly only if your permission map puts creates in tier 1, and log it either way.</p>
+<div class="dd-warn"><span class="dd-note-label">Watch out</span><p>Never let an agent merge records on a fuzzy match by itself. A wrong merge mixes two customers' histories, and it's far harder to split them than to merge two duplicates later.</p></div>
+
+<p class="dd-kicker">Move 04 · Audit</p>
+<h2 id="log">Log every write so you can see it and undo it</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>A CRM audit trail that records who changed what, when, from what value, and why.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Without it, a bad week of agent writes is invisible until a customer or a report exposes it.</p></div>
+<div><span class="dd-lab">Do this</span><p>Turn on the CRM's change history and keep the agent's own write log beside it.</p></div>
+</div>
+<p>Many CRMs already record property history. HubSpot's record history shows each change's value, date and source, names a custom agent when one made the change, and offers a restore option on some rows. For reference, check the documentation <a href="https://knowledge.hubspot.com/records/view-record-property-history" target="_blank" rel="noopener">here</a>. That only helps if the agent writes under its own identity, which is one more reason to give it a separate user.</p>
+<p>Add a write log of your own, because the CRM history usually shows what changed but not why. One row per write is enough:</p>
+<div class="dd-table-wrap"><table>
+<thead><tr><th>Column</th><th>Example of what goes in it</th></tr></thead>
+<tbody>
+<tr><td>Time and record</td><td>Date, time, record ID and link</td></tr>
+<tr><td>Field</td><td>The field or action (create, update, merge)</td></tr>
+<tr><td>Before and after</td><td>The old value and the new one</td></tr>
+<tr><td>Tier</td><td>1, 2 or 3 from the permission map</td></tr>
+<tr><td>Reason</td><td>The message or evidence the agent used</td></tr>
+<tr><td>Approved by</td><td>Blank for tier 1; the person's name for tiers 2 and 3</td></tr>
+<tr><td>Status</td><td>Applied, rejected or reverted, with the reason</td></tr>
+</tbody>
+</table></div>
+<p>When you undo an agent's write, record the reversal as a new row rather than deleting the old one. The SD Times piece makes the same point: an undo is only as safe as the log behind it.</p>
+<div class="dd-bottom"><span class="dd-note-label">Dijae's rule</span><p>An agent may write to your CRM only what you could explain, check and undo tomorrow morning. If you can't see it in a log, it shouldn't be in the record.</p></div>
+
+<p class="dd-kicker">Move 05 · Measure</p>
+<h2 id="score">Score CRM data quality every week</h2>
+<div class="dd-move">
+<div><span class="dd-lab">What</span><p>Four numbers, read every week alongside your sales dashboard.</p></div>
+<div><span class="dd-lab">Why it matters</span><p>Data quality drifts slowly; a weekly number catches it before reports go wrong.</p></div>
+<div><span class="dd-lab">Do this</span><p>Count from the write log and a duplicate report, then act on the worst number first.</p></div>
+</div>
+<figure class="dd-fig">
+<svg class="dk" viewBox="0 0 640 300" role="img" aria-labelledby="cx2t cx2d" xmlns="http://www.w3.org/2000/svg">
+<title id="cx2t">Weekly CRM data quality scorecard</title>
+<desc id="cx2d">Four tiles with illustrative values: new duplicates created 3, invalid values rejected 7, agent writes reverted 1.5 percent, changes from an unknown source 0, highlighted green. A note says all figures are illustrative.</desc>
+<defs><linearGradient id="cxg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2224"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="300" rx="14" fill="url(#cxg2)"/>
+<text x="24" y="34" class="svg-k">EXHIBIT · WEEKLY SCORECARD (ILLUSTRATIVE FIGURES)</text>
+<g fill="#17191b" stroke="#2e3a42" stroke-width="1.5"><rect x="20" y="60" width="140" height="170" rx="12"/><rect x="172" y="60" width="140" height="170" rx="12"/><rect x="324" y="60" width="140" height="170" rx="12"/></g>
+<rect x="476" y="60" width="144" height="170" rx="12" fill="#10302a" stroke="#3fbfa6" stroke-width="2"/>
+<text x="90" y="132" class="svg-num" text-anchor="middle" style="font-size:40px">3</text><text x="90" y="170" class="svg-s" text-anchor="middle">new duplicates</text><text x="90" y="188" class="svg-s" text-anchor="middle">created</text>
+<text x="242" y="132" class="svg-num" text-anchor="middle" style="font-size:40px">7</text><text x="242" y="170" class="svg-s" text-anchor="middle">invalid values</text><text x="242" y="188" class="svg-s" text-anchor="middle">rejected</text>
+<text x="394" y="132" class="svg-num" text-anchor="middle" style="font-size:40px">1.5%</text><text x="394" y="170" class="svg-s" text-anchor="middle">agent writes</text><text x="394" y="188" class="svg-s" text-anchor="middle">reverted</text>
+<text x="548" y="132" class="svg-num" text-anchor="middle" style="font-size:40px">0</text><text x="548" y="170" class="svg-s" text-anchor="middle">changes from an</text><text x="548" y="188" class="svg-s" text-anchor="middle">unknown source</text>
+<text x="24" y="262" class="svg-ax">TARGET: FEWER DUPLICATES AND REVERSALS</text><text x="24" y="284" class="svg-ax">ZERO UNKNOWN-SOURCE CHANGES</text>
+</svg>
+<figcaption><b>Exhibit 2.</b> Four numbers are enough to tell whether the agent is keeping your data clean; every value shown is an illustrative example.</figcaption>
+</figure>
+<p>Read the scorecard in a fixed slot each week. Rising duplicates point to Move 03, rising rejections to a conversation script that collects bad data, rising reversals to a tier map that's too generous, and any unknown-source change to a permission gap. If you already run the one-page sales view from <a href="https://www.dijaedadula.com/automation-dashboard">A One-Page Small Business KPI Dashboard</a>, put these four numbers on a second tab.</p>
+<div class="dd-table-wrap"><table class="dd-check">
+<thead><tr><th></th><th>Decision checklist before the agent gets write access</th></tr></thead>
+<tbody>
+<tr><td></td><td>Every field and action sorted into tier 1, 2 or 3, signed off by the CRM owner</td></tr>
+<tr><td></td><td>Agent connected with its own user or key, limited to its tiers; no admin access</td></tr>
+<tr><td></td><td>Field rules written and checked in the agent's write step, not only in the CRM</td></tr>
+<tr><td></td><td>Lookup on email and phone before every create; fuzzy matches go to the queue</td></tr>
+<tr><td></td><td>Write timeouts recorded as possibly done and never re-sent blindly</td></tr>
+<tr><td></td><td>Write log live with before and after values, reason and approver</td></tr>
+<tr><td></td><td>Ten test conversations run, including a returning customer and a bad phone number, with every write checked by hand</td></tr>
+<tr><td></td><td>Weekly scorecard owner named and first review booked</td></tr>
+</tbody>
+</table></div>
+<p><b>Success metric:</b> after four weeks, the number of new duplicates and reverted writes is flat or falling, and no change comes from an unknown source.</p>
+<p>An honest limitation: these controls keep the agent from making your data worse, but they don't clean what's already there. If the CRM is full of old duplicates and empty fields, run a one-time cleanup first, ideally before the agent arrives, or the agent will read bad records and act on them. That's the same reason <a href="https://www.dijaedadula.com/assist-first-automate-second">Assist First, Automate Second</a> starts every agent with suggestions before writes.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Should an AI agent have write access to my CRM?</h3>
+<p>Yes, for a defined set of low-risk fields, once a permission map, field rules, a duplicate check and a write log are in place. Deal stages, amounts, close dates and deletes should stay with a person.</p>
+<h3>How do I stop an AI agent from creating duplicate records?</h3>
+<p>Make it look up the contact by normalized email and phone before every create, update on an exact match, send near matches to a review queue, and never re-send a write that timed out without checking first.</p>
+<h3>What is a CRM audit trail?</h3>
+<p>A CRM audit trail is the record of who changed which field, when, from what value to what value, and why. Many CRMs keep property history; add your own write log so each agent change carries its reason and approver.</p>
+<h3>What is AI CRM integration?</h3>
+<p>AI CRM integration connects an AI assistant or agent to your CRM so it can read, write and act on customer records, usually through an API, a native connector or MCP. The write side is where data quality is won or lost.</p>
+<h3>How often should I check CRM data hygiene once an agent is live?</h3>
+<p>Weekly. Count new duplicates, rejected values, reverted agent writes and unknown-source changes, and fix the worst one first.</p>
+
+<div class="dd-cta">
+<p class="dd-cta-title">Get one practical AI idea every week</p>
+<p>Join the free weekly newsletter: <a href="https://grow.dijaedadula.com/newsletter">Subscribe</a>. Planning to connect an AI agent to your CRM? <a href="https://www.dijaedadula.com/book">Book a free AI Automation Blueprint call</a>.</p>
+</div>
+<h2>References</h2>
+<ol class="dd-refs">
+<li><a href="https://www.gartner.com/en/data-analytics/topics/data-quality" target="_blank" rel="noopener">Data Quality: Best Practices for Accurate Insights</a>, Gartner. Cites Gartner research from 2020 on the average yearly cost of poor data quality.</li>
+<li><a href="https://sdtimes.com/crm/your-crm-sync-is-lossy-heres-what-ai-agents-need-to-do-instead/" target="_blank" rel="noopener">Your CRM Sync Is Lossy. Here's What AI Agents Need to Do Instead</a>, Madhu Korepu, SD Times, November 23, 2026. Includes the Salesforce 2026 State of Sales figure.</li>
+<li><a href="https://pipeline.zoominfo.com/operations/ai-agents-in-crm" target="_blank" rel="noopener">AI Agents for CRM: How Much Autonomy to Allow Without Review</a>, ZoomInfo Pipeline, updated 2026. Based on interviews with about 50 senior go-to-market leaders.</li>
+<li><a href="https://knowledge.hubspot.com/properties/set-validation-rules-for-properties" target="_blank" rel="noopener">Set validation rules for a property</a>, HubSpot Knowledge Base. Accessed December 28, 2026.</li>
+<li><a href="https://knowledge.hubspot.com/records/view-record-property-history" target="_blank" rel="noopener">View a record's property history</a>, HubSpot Knowledge Base. Accessed December 28, 2026.</li>
+<li><a href="https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2" target="_blank" rel="noopener">Resolve and Prevent Duplicate Data in Salesforce</a>, Salesforce Trailhead.</li>
+</ol>
+<h2>Keep reading</h2>
+<ul class="dd-more">
+<li><a href="https://www.dijaedadula.com/crm-pipeline-stages-service-business">CRM Pipeline Stages for Service Businesses: Where Automation Fits</a></li>
+<li><a href="https://www.dijaedadula.com/ai-agent-guardrails">How to Stop an AI Agent From Making Things Up: Guardrails for Business Chatbots</a></li>
+<li><a href="https://www.dijaedadula.com/mcp-ai-agent-business-tools">Build an AI Agent That Uses Your Business Tools With MCP</a></li>
+<li><a href="https://www.dijaedadula.com/blog">See all posts on the blog</a></li>
+</ul>
+</div>

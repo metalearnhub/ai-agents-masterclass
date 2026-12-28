@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "clean-crm-data-ai-agents",
+   "title": "Clean CRM Data When AI Agents Write to Your CRM: Field Rules, Duplicates and an Audit Trail",
+   "blurb": "A write-permission map, field rules, a search-before-create rule, an audit trail and a weekly scorecard for agents that write to your CRM."
+  },
+  {
    "slug": "automation-dashboard",
    "title": "A One-Page Small Business KPI Dashboard for Leads, Replies and Bookings",
    "blurb": "Six numbers and one alarm that show whether your chatbot, follow-up and bookings work, with a Google Sheets build and a weekly routine."

@@ -385,6 +385,11 @@
    "slug": "automation-dashboard",
    "title": "A One-Page Small Business KPI Dashboard for Leads, Replies and Bookings",
    "blurb": "Six numbers and one alarm that show whether your chatbot, follow-up and booking flow turn messages into appointments."
+  },
+  {
+   "slug": "clean-crm-data-ai-agents",
+   "title": "Clean CRM Data When AI Agents Write to Your CRM: Field Rules, Duplicates and an Audit Trail",
+   "blurb": "A write-permission map, field rules, duplicate checks and an audit trail that keep your CRM clean once an AI agent can write to it."
   }
  ],
  "sent": [
