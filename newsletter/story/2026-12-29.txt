@@ -1,0 +1,18 @@
+Hi {{first_name}},
+
+Imagine a small online shop on a busy sale weekend. A chatbot handles the rush: it confirms cash-on-delivery orders, answers sizing questions in a friendly voice, and spots the one customer whose message is really a complaint. By Monday the parcels that went out are the ones that will be accepted, and the angry customer was talking to a person within minutes.
+
+Nothing in that weekend is magic. It is three small decisions made before the rush, and each one is covered in last Friday's guides.
+
+First, protect the order. A short confirmation message in chat, a rule for repeat no-shows and a person on risky orders: https://www.dijaedadula.com/stop-bogus-cod-orders
+
+Second, sound like your business. A written voice section, the right settings and a quick tone test: https://www.dijaedadula.com/chatbot-sound-human
+
+Third, know when to step aside. Seven handoff triggers and a handoff test: https://www.dijaedadula.com/ai-chatbot-human-handoff
+
+One step for this week: write down the three situations where you always want a person, not a bot, to answer.
+
+Book your free Blueprint call: https://www.dijaedadula.com/book
+
+Talk soon,
+Dijae

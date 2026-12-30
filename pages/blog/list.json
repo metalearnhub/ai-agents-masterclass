@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "eu-ai-act-chatbots",
+   "title": "The EU AI Act and Chatbots: What Businesses Selling Abroad Should Know",
+   "blurb": "What Article 50 requires from chatbots that talk to people in the EU, who it reaches outside Europe, the fines, and a setup you can test."
+  },
+  {
    "slug": "clean-crm-data-ai-agents",
    "title": "Clean CRM Data When AI Agents Write to Your CRM: Field Rules, Duplicates and an Audit Trail",
    "blurb": "A write-permission map, field rules, a search-before-create rule, an audit trail and a weekly scorecard for agents that write to your CRM."
