@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "webinar-follow-up-automation",
+   "title": "Event and Webinar Follow-Up Automation: From Registration to Replay",
+   "blurb": "A reminder timeline, what Messenger still allows after 24 hours, separate paths for attendees and no-shows, and a test table."
+  },
+  {
    "slug": "website-chat-widget-vs-messenger",
    "title": "Website Chat Widget or Messenger: Where Should Your Chatbot Live?",
    "blurb": "Choose by where customers start the conversation and how long they take to buy, what changed when Meta retired its chat plugin, and how to measure it."
