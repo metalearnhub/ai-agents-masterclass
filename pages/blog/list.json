@@ -1,6 +1,11 @@
 {
  "posts": [
   {
+   "slug": "train-team-ai-agent",
+   "title": "Training Your Team to Work Alongside an AI Agent: Roles, Handoffs and a 30-Day Plan",
+   "blurb": "The three roles that change, five skills to teach first, a copy-ready handoff drill, a 30-day plan and a weekly scorecard."
+  },
+  {
    "slug": "webinar-follow-up-automation",
    "title": "Event and Webinar Follow-Up Automation: From Registration to Replay",
    "blurb": "A reminder timeline, what Messenger still allows after 24 hours, separate paths for attendees and no-shows, and a test table."
